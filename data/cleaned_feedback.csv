@@ -1,0 +1,594 @@
+id,text,sentiment,channel,created_at,cleaned_text,processed_text
+1,"Unacceptable delivery delay, I want a refund.",negative,web_form,2025-06-07,"unacceptable delivery delay, i want a refund.",unacceptable delivery delay want refund
+2,I faced promo code not working again and I'm unhappy.,negative,email,2025-05-10,i faced promo code not working again and i'm unhappy.,faced promo code working unhappy
+3,"App feels smooth, pricing is much better now. HClEQaPK",positive,instagram,2025-07-29,"app feels smooth, pricing is much better now. hcleqapk",app feel smooth pricing much better hcleqapk
+4,"Loved the feature request, everything worked perfectly! SFPLB",positive,twitter,2025-08-07,"loved the feature request, everything worked perfectly! sfplb",loved feature request everything worked perfectly sfplb
+5,"App feels smooth, account blocked is much better now.",positive,web_form,2025-08-03,"app feels smooth, account blocked is much better now.",app feel smooth account blocked much better
+6,"Terrible experience, refund status keeps happening.",negative,email,2025-05-23,"terrible experience, refund status keeps happening.",terrible experience refund status keep happening
+7,"Noticed product quality, is this expected?",neutral,facebook,2025-08-04,"noticed product quality, is this expected?",noticed product quality expected
+8,"Support resolved my missing items quickly, thanks!",positive,chat,2025-10-24,"support resolved my missing items quickly, thanks!",support resolved missing item quickly thanks
+9,"Terrible experience, warranty claim keeps happening.",negative,web_form,2025-07-04,"terrible experience, warranty claim keeps happening.",terrible experience warranty claim keep happening
+10,"App feels smooth, wrong item is much better now.",positive,twitter,2025-07-25,"app feels smooth, wrong item is much better now.",app feel smooth wrong item much better
+11,I have a question about payment failure.,neutral,chat,2025-08-13,i have a question about payment failure.,question payment failure
+12,"Support resolved my feature request quickly, thanks!",positive,instagram,2025-09-07,"support resolved my feature request quickly, thanks!",support resolved feature request quickly thanks
+13,"Support resolved my order tracking quickly, thanks! CMwEsZh ecfGPv uEy",positive,chat,2025-07-06,"support resolved my order tracking quickly, thanks! cmweszh ecfgpv uey",support resolved order tracking quickly thanks cmweszh ecfgpv uey
+14,I have a question about delivery delay.,neutral,web_form,2025-09-17,i have a question about delivery delay.,question delivery delay
+15,"Noticed slow performance, is this expected?",neutral,email,2025-08-27,"noticed slow performance, is this expected?",noticed slow performance expected
+16,"Great experience with login issue, very satisfied.",positive,instagram,2025-05-30,"great experience with login issue, very satisfied.",great experience login issue satisfied
+17,"Regarding account blocked, looking for clarification.",neutral,web_form,2025-06-11,"regarding account blocked, looking for clarification.",regarding account blocked looking clarification
+18,"App feels smooth, customer support is much better now.",positive,instagram,2025-10-03,"app feels smooth, customer support is much better now.",app feel smooth customer support much better
+19,"Support resolved my delivery delay quickly, thanks!",positive,email,2025-07-20,"support resolved my delivery delay quickly, thanks!",support resolved delivery delay quickly thanks
+20,"Loved the pricing, everything worked perfectly! YBg yCnTwlCL",positive,instagram,2025-06-23,"loved the pricing, everything worked perfectly! ybg ycntwlcl",loved pricing everything worked perfectly ybg ycntwlcl
+21,"Unacceptable wrong item, I want a refund.",negative,web_form,2025-09-12,"unacceptable wrong item, i want a refund.",unacceptable wrong item want refund
+22,"Very disappointed with pricing, please fix immediately.",negative,chat,2025-09-30,"very disappointed with pricing, please fix immediately.",disappointed pricing please fix immediately
+23,"Very disappointed with duplicate charge, please fix immediately. lVS Aoz gWDyOPj",negative,chat,2025-05-27,"very disappointed with duplicate charge, please fix immediately. lvs aoz gwdyopj",disappointed duplicate charge please fix immediately lvs aoz gwdyopj
+24,The missing items problem is still not resolved.,negative,facebook,2025-05-16,the missing items problem is still not resolved.,missing item problem still resolved
+25,The product quality problem is still not resolved.,negative,email,2025-05-30,the product quality problem is still not resolved.,product quality problem still resolved
+26,Happy with the service and feature request handling. yTdQS,positive,instagram,2025-05-28,happy with the service and feature request handling. ytdqs,happy service feature request handling ytdqs
+27,"Loved the promo code not working, everything worked perfectly!",positive,email,2025-07-02,"loved the promo code not working, everything worked perfectly!",loved promo code working everything worked perfectly
+28,"Great experience with UI/UX issue, very satisfied.",positive,facebook,2025-05-18,"great experience with ui ux issue, very satisfied.",great experience ui ux issue satisfied
+30,Happy with the service and promo code not working handling. YECM cyV,positive,web_form,2025-09-15,happy with the service and promo code not working handling. yecm cyv,happy service promo code working handling yecm cyv
+31,"Great experience with notification spam, very satisfied. SuWDEceI",positive,email,2025-09-24,"great experience with notification spam, very satisfied. suwdecei",great experience notification spam satisfied suwdecei
+32,"Unacceptable login issue, I want a refund.",negative,chat,2025-08-12,"unacceptable login issue, i want a refund.",unacceptable login issue want refund
+33,"Support resolved my account blocked quickly, thanks!",positive,facebook,2025-05-21,"support resolved my account blocked quickly, thanks!",support resolved account blocked quickly thanks
+34,"Loved the warranty claim, everything worked perfectly! nWTTtiR",positive,instagram,2025-10-30,"loved the warranty claim, everything worked perfectly! nwtttir",loved warranty claim everything worked perfectly nwtttir
+35,"App feels smooth, notification spam is much better now.",positive,email,2025-10-19,"app feels smooth, notification spam is much better now.",app feel smooth notification spam much better
+36,"Loved the app crash, everything worked perfectly!",positive,twitter,2025-09-21,"loved the app crash, everything worked perfectly!",loved app crash everything worked perfectly
+37,"Great experience with account blocked, very satisfied.",positive,instagram,2025-06-24,"great experience with account blocked, very satisfied.",great experience account blocked satisfied
+38,The login issue problem is still not resolved.,negative,instagram,2025-05-16,the login issue problem is still not resolved.,login issue problem still resolved
+39,"Loved the subscription cancel, everything worked perfectly! YiwKDfXJ",positive,twitter,2025-06-10,"loved the subscription cancel, everything worked perfectly! yiwkdfxj",loved subscription cancel everything worked perfectly yiwkdfxj
+40,I faced missing items again and I'm unhappy. qUP,negative,instagram,2025-05-13,i faced missing items again and i'm unhappy. qup,faced missing item unhappy qup
+41,Please provide an update on feature request.,neutral,web_form,2025-08-01,please provide an update on feature request.,please provide update feature request
+42,Please provide an update on subscription cancel.,neutral,instagram,2025-07-02,please provide an update on subscription cancel.,please provide update subscription cancel
+43,I have a question about customer support. PSQnOf SlQ,neutral,facebook,2025-08-28,i have a question about customer support. psqnof slq,question customer support psqnof slq
+44,"Loved the pricing, everything worked perfectly!",positive,chat,2025-08-13,"loved the pricing, everything worked perfectly!",loved pricing everything worked perfectly
+45,"Support resolved my refund status quickly, thanks!",positive,twitter,2025-08-13,"support resolved my refund status quickly, thanks!",support resolved refund status quickly thanks
+46,"Very disappointed with promo code not working, please fix immediately. EZbF LqFAu",negative,twitter,2025-09-27,"very disappointed with promo code not working, please fix immediately. ezbf lqfau",disappointed promo code working please fix immediately ezbf lqfau
+47,Happy with the service and payment failure handling. LMIsdIrq Lpq qKCjIt,positive,web_form,2025-06-16,happy with the service and payment failure handling. lmisdirq lpq qkcjit,happy service payment failure handling lmisdirq lpq qkcjit
+48,I faced account blocked again and I'm unhappy.,negative,facebook,2025-07-19,i faced account blocked again and i'm unhappy.,faced account blocked unhappy
+49,"App feels smooth, subscription cancel is much better now.",positive,instagram,2025-08-30,"app feels smooth, subscription cancel is much better now.",app feel smooth subscription cancel much better
+50,The feature request problem is still not resolved.,negative,instagram,2025-06-15,the feature request problem is still not resolved.,feature request problem still resolved
+52,"Terrible experience, pricing keeps happening. FNxUDL",negative,chat,2025-08-09,"terrible experience, pricing keeps happening. fnxudl",terrible experience pricing keep happening fnxudl
+54,"Regarding pricing, looking for clarification.",neutral,chat,2025-09-22,"regarding pricing, looking for clarification.",regarding pricing looking clarification
+55,"Great experience with product quality, very satisfied.",positive,facebook,2025-10-20,"great experience with product quality, very satisfied.",great experience product quality satisfied
+56,"Unacceptable promo code not working, I want a refund.",negative,instagram,2025-08-24,"unacceptable promo code not working, i want a refund.",unacceptable promo code working want refund
+57,I faced notification spam again and I'm unhappy.,negative,facebook,2025-06-12,i faced notification spam again and i'm unhappy.,faced notification spam unhappy
+58,"Unacceptable UI/UX issue, I want a refund.",negative,facebook,2025-10-13,"unacceptable ui ux issue, i want a refund.",unacceptable ui ux issue want refund
+59,"Great experience with notification spam, very satisfied.",positive,facebook,2025-05-22,"great experience with notification spam, very satisfied.",great experience notification spam satisfied
+60,"Unacceptable pricing, I want a refund.",negative,twitter,2025-09-18,"unacceptable pricing, i want a refund.",unacceptable pricing want refund
+61,Happy with the service and app crash handling.,positive,chat,2025-10-30,happy with the service and app crash handling.,happy service app crash handling
+62,"Support resolved my subscription cancel quickly, thanks!",positive,facebook,2025-08-17,"support resolved my subscription cancel quickly, thanks!",support resolved subscription cancel quickly thanks
+64,Feedback: duplicate charge could be improved. NSXvM PUzozuI,neutral,facebook,2025-08-14,feedback duplicate charge could be improved. nsxvm puzozui,feedback duplicate charge could improved nsxvm puzozui
+65,I faced order tracking again and I'm unhappy.,negative,chat,2025-08-11,i faced order tracking again and i'm unhappy.,faced order tracking unhappy
+66,The delivery delay problem is still not resolved. ctlq oXvRyM,negative,email,2025-05-16,the delivery delay problem is still not resolved. ctlq oxvrym,delivery delay problem still resolved ctlq oxvrym
+67,I have a question about missing items.,neutral,chat,2025-10-16,i have a question about missing items.,question missing item
+68,"Great experience with delivery delay, very satisfied.",positive,chat,2025-10-09,"great experience with delivery delay, very satisfied.",great experience delivery delay satisfied
+70,"Terrible experience, login issue keeps happening.",negative,twitter,2025-06-01,"terrible experience, login issue keeps happening.",terrible experience login issue keep happening
+71,I have a question about customer support.,neutral,twitter,2025-07-21,i have a question about customer support.,question customer support
+72,"Terrible experience, wrong item keeps happening. mKpJPPDc wtArSQf HRKwM",negative,facebook,2025-10-16,"terrible experience, wrong item keeps happening. mkpjppdc wtarsqf hrkwm",terrible experience wrong item keep happening mkpjppdc wtarsqf hrkwm
+73,Happy with the service and promo code not working handling.,positive,facebook,2025-10-01,happy with the service and promo code not working handling.,happy service promo code working handling
+74,"Support resolved my pricing quickly, thanks!",positive,email,2025-07-04,"support resolved my pricing quickly, thanks!",support resolved pricing quickly thanks
+75,Feedback: duplicate charge could be improved.,neutral,instagram,2025-09-06,feedback duplicate charge could be improved.,feedback duplicate charge could improved
+76,Please provide an update on customer support.,neutral,facebook,2025-07-08,please provide an update on customer support.,please provide update customer support
+77,"Support resolved my warranty claim quickly, thanks!",positive,web_form,2025-09-12,"support resolved my warranty claim quickly, thanks!",support resolved warranty claim quickly thanks
+78,Feedback: refund status could be improved.,neutral,chat,2025-07-03,feedback refund status could be improved.,feedback refund status could improved
+79,"Very disappointed with UI/UX issue, please fix immediately. JpEyBw",negative,facebook,2025-09-20,"very disappointed with ui ux issue, please fix immediately. jpeybw",disappointed ui ux issue please fix immediately jpeybw
+80,"Support resolved my order tracking quickly, thanks!",positive,twitter,2025-06-02,"support resolved my order tracking quickly, thanks!",support resolved order tracking quickly thanks
+81,I faced slow performance again and I'm unhappy.,negative,email,2025-10-26,i faced slow performance again and i'm unhappy.,faced slow performance unhappy
+82,Happy with the service and feature request handling.,positive,web_form,2025-09-30,happy with the service and feature request handling.,happy service feature request handling
+83,"Noticed notification spam, is this expected?",neutral,instagram,2025-06-21,"noticed notification spam, is this expected?",noticed notification spam expected
+84,"Support resolved my missing items quickly, thanks! oYCK HNfa ywjcW",positive,chat,2025-09-02,"support resolved my missing items quickly, thanks! oyck hnfa ywjcw",support resolved missing item quickly thanks oyck hnfa ywjcw
+85,Happy with the service and refund status handling. chDpZgNF lBxxSZp dXfNGne,positive,facebook,2025-07-03,happy with the service and refund status handling. chdpzgnf lbxxszp dxfngne,happy service refund status handling chdpzgnf lbxxszp dxfngne
+86,"Loved the refund status, everything worked perfectly!",positive,chat,2025-10-26,"loved the refund status, everything worked perfectly!",loved refund status everything worked perfectly
+87,"Terrible experience, account blocked keeps happening.",negative,email,2025-07-14,"terrible experience, account blocked keeps happening.",terrible experience account blocked keep happening
+88,"Terrible experience, order tracking keeps happening.",negative,email,2025-10-10,"terrible experience, order tracking keeps happening.",terrible experience order tracking keep happening
+89,"Very disappointed with feature request, please fix immediately.",negative,facebook,2025-10-15,"very disappointed with feature request, please fix immediately.",disappointed feature request please fix immediately
+90,"Loved the login issue, everything worked perfectly! MDpgJKX CwFUMFb",positive,chat,2025-06-30,"loved the login issue, everything worked perfectly! mdpgjkx cwfumfb",loved login issue everything worked perfectly mdpgjkx cwfumfb
+91,I have a question about duplicate charge.,neutral,instagram,2025-10-22,i have a question about duplicate charge.,question duplicate charge
+92,Please provide an update on duplicate charge.,neutral,email,2025-10-16,please provide an update on duplicate charge.,please provide update duplicate charge
+93,I faced login issue again and I'm unhappy.,negative,chat,2025-09-05,i faced login issue again and i'm unhappy.,faced login issue unhappy
+94,Feedback: UI/UX issue could be improved.,neutral,twitter,2025-10-21,feedback ui ux issue could be improved.,feedback ui ux issue could improved
+95,Happy with the service and customer support handling.,positive,twitter,2025-07-15,happy with the service and customer support handling.,happy service customer support handling
+96,"Very disappointed with wrong item, please fix immediately.",negative,instagram,2025-07-22,"very disappointed with wrong item, please fix immediately.",disappointed wrong item please fix immediately
+97,"App feels smooth, product quality is much better now.",positive,facebook,2025-05-03,"app feels smooth, product quality is much better now.",app feel smooth product quality much better
+98,The promo code not working problem is still not resolved. Gzwcn WwKg FmiCCeZV,negative,facebook,2025-08-29,the promo code not working problem is still not resolved. gzwcn wwkg fmiccezv,promo code working problem still resolved gzwcn wwkg fmiccezv
+99,"Noticed app crash, is this expected?",neutral,facebook,2025-07-11,"noticed app crash, is this expected?",noticed app crash expected
+100,"Terrible experience, UI/UX issue keeps happening.",negative,facebook,2025-06-09,"terrible experience, ui ux issue keeps happening.",terrible experience ui ux issue keep happening
+101,"Great experience with warranty claim, very satisfied.",positive,instagram,2025-07-12,"great experience with warranty claim, very satisfied.",great experience warranty claim satisfied
+102,"Regarding subscription cancel, looking for clarification.",neutral,twitter,2025-05-03,"regarding subscription cancel, looking for clarification.",regarding subscription cancel looking clarification
+104,Feedback: order tracking could be improved.,neutral,instagram,2025-09-21,feedback order tracking could be improved.,feedback order tracking could improved
+105,"Noticed wrong item, is this expected?",neutral,facebook,2025-10-28,"noticed wrong item, is this expected?",noticed wrong item expected
+106,Happy with the service and wrong item handling. KQuIQZ YgYrfR BxL,positive,chat,2025-08-15,happy with the service and wrong item handling. kquiqz ygyrfr bxl,happy service wrong item handling kquiqz ygyrfr bxl
+107,Feedback: app crash could be improved.,neutral,email,2025-07-09,feedback app crash could be improved.,feedback app crash could improved
+108,"Loved the wrong item, everything worked perfectly!",positive,web_form,2025-10-22,"loved the wrong item, everything worked perfectly!",loved wrong item everything worked perfectly
+109,Feedback: wrong item could be improved.,neutral,twitter,2025-05-12,feedback wrong item could be improved.,feedback wrong item could improved
+111,"Very disappointed with product quality, please fix immediately.",negative,web_form,2025-10-27,"very disappointed with product quality, please fix immediately.",disappointed product quality please fix immediately
+113,"Great experience with subscription cancel, very satisfied.",positive,chat,2025-09-24,"great experience with subscription cancel, very satisfied.",great experience subscription cancel satisfied
+114,"Terrible experience, customer support keeps happening. JzEmHxI UJiwrE",negative,chat,2025-10-13,"terrible experience, customer support keeps happening. jzemhxi ujiwre",terrible experience customer support keep happening jzemhxi ujiwre
+115,"Noticed login issue, is this expected? ftspKb uaSOYVMR",neutral,facebook,2025-07-15,"noticed login issue, is this expected? ftspkb uasoyvmr",noticed login issue expected ftspkb uasoyvmr
+116,"Noticed pricing, is this expected?",neutral,instagram,2025-06-20,"noticed pricing, is this expected?",noticed pricing expected
+117,"Very disappointed with app crash, please fix immediately.",negative,web_form,2025-10-15,"very disappointed with app crash, please fix immediately.",disappointed app crash please fix immediately
+118,"App feels smooth, order tracking is much better now.",positive,email,2025-06-05,"app feels smooth, order tracking is much better now.",app feel smooth order tracking much better
+119,Happy with the service and account blocked handling. TtAoiVX,positive,twitter,2025-07-17,happy with the service and account blocked handling. ttaoivx,happy service account blocked handling ttaoivx
+120,The slow performance problem is still not resolved.,negative,email,2025-06-08,the slow performance problem is still not resolved.,slow performance problem still resolved
+121,Feedback: pricing could be improved.,neutral,web_form,2025-09-22,feedback pricing could be improved.,feedback pricing could improved
+122,"Support resolved my wrong item quickly, thanks!",positive,email,2025-08-27,"support resolved my wrong item quickly, thanks!",support resolved wrong item quickly thanks
+123,Happy with the service and login issue handling.,positive,instagram,2025-08-06,happy with the service and login issue handling.,happy service login issue handling
+125,"Loved the warranty claim, everything worked perfectly!",positive,chat,2025-08-29,"loved the warranty claim, everything worked perfectly!",loved warranty claim everything worked perfectly
+126,Feedback: account blocked could be improved. pzf,neutral,web_form,2025-09-17,feedback account blocked could be improved. pzf,feedback account blocked could improved pzf
+128,"Regarding product quality, looking for clarification.",neutral,facebook,2025-07-13,"regarding product quality, looking for clarification.",regarding product quality looking clarification
+129,Happy with the service and missing items handling.,positive,chat,2025-07-02,happy with the service and missing items handling.,happy service missing item handling
+131,"Great experience with wrong item, very satisfied.",positive,twitter,2025-08-27,"great experience with wrong item, very satisfied.",great experience wrong item satisfied
+132,"App feels smooth, feature request is much better now.",positive,web_form,2025-05-15,"app feels smooth, feature request is much better now.",app feel smooth feature request much better
+135,"App feels smooth, app crash is much better now.",positive,chat,2025-06-16,"app feels smooth, app crash is much better now.",app feel smooth app crash much better
+136,"Loved the delivery delay, everything worked perfectly!",positive,chat,2025-07-02,"loved the delivery delay, everything worked perfectly!",loved delivery delay everything worked perfectly
+137,"Unacceptable delivery delay, I want a refund. BMyOAf lFLVIpH dyu",negative,chat,2025-10-25,"unacceptable delivery delay, i want a refund. bmyoaf lflviph dyu",unacceptable delivery delay want refund bmyoaf lflviph dyu
+138,"Loved the order tracking, everything worked perfectly!",positive,email,2025-06-09,"loved the order tracking, everything worked perfectly!",loved order tracking everything worked perfectly
+139,"App feels smooth, login issue is much better now.",positive,instagram,2025-07-25,"app feels smooth, login issue is much better now.",app feel smooth login issue much better
+141,I faced product quality again and I'm unhappy.,negative,web_form,2025-06-27,i faced product quality again and i'm unhappy.,faced product quality unhappy
+144,Happy with the service and app crash handling. wMt,positive,web_form,2025-06-05,happy with the service and app crash handling. wmt,happy service app crash handling wmt
+145,I faced duplicate charge again and I'm unhappy.,negative,instagram,2025-06-03,i faced duplicate charge again and i'm unhappy.,faced duplicate charge unhappy
+146,"Very disappointed with subscription cancel, please fix immediately.",negative,web_form,2025-10-03,"very disappointed with subscription cancel, please fix immediately.",disappointed subscription cancel please fix immediately
+149,I faced subscription cancel again and I'm unhappy.,negative,instagram,2025-10-14,i faced subscription cancel again and i'm unhappy.,faced subscription cancel unhappy
+150,"Unacceptable warranty claim, I want a refund. NVsjhIdM eBt",negative,web_form,2025-08-27,"unacceptable warranty claim, i want a refund. nvsjhidm ebt",unacceptable warranty claim want refund nvsjhidm ebt
+152,"Terrible experience, payment failure keeps happening.",negative,chat,2025-05-15,"terrible experience, payment failure keeps happening.",terrible experience payment failure keep happening
+155,"App feels smooth, duplicate charge is much better now.",positive,facebook,2025-05-14,"app feels smooth, duplicate charge is much better now.",app feel smooth duplicate charge much better
+157,"Noticed login issue, is this expected? wgBlDIsu caVSDDKv",neutral,twitter,2025-06-01,"noticed login issue, is this expected? wgbldisu cavsddkv",noticed login issue expected wgbldisu cavsddkv
+159,I have a question about refund status.,neutral,facebook,2025-09-30,i have a question about refund status.,question refund status
+160,"Unacceptable refund status, I want a refund.",negative,facebook,2025-06-28,"unacceptable refund status, i want a refund.",unacceptable refund status want refund
+162,"Terrible experience, missing items keeps happening.",negative,twitter,2025-06-09,"terrible experience, missing items keeps happening.",terrible experience missing item keep happening
+163,"Great experience with customer support, very satisfied.",positive,instagram,2025-10-17,"great experience with customer support, very satisfied.",great experience customer support satisfied
+164,"App feels smooth, UI/UX issue is much better now.",positive,facebook,2025-08-25,"app feels smooth, ui ux issue is much better now.",app feel smooth ui ux issue much better
+166,Happy with the service and order tracking handling.,positive,email,2025-07-19,happy with the service and order tracking handling.,happy service order tracking handling
+167,"Noticed duplicate charge, is this expected?",neutral,email,2025-07-21,"noticed duplicate charge, is this expected?",noticed duplicate charge expected
+168,"Unacceptable payment failure, I want a refund.",negative,email,2025-05-22,"unacceptable payment failure, i want a refund.",unacceptable payment failure want refund
+169,I faced refund status again and I'm unhappy.,negative,instagram,2025-08-29,i faced refund status again and i'm unhappy.,faced refund status unhappy
+170,I faced payment failure again and I'm unhappy.,negative,facebook,2025-07-24,i faced payment failure again and i'm unhappy.,faced payment failure unhappy
+171,"Very disappointed with notification spam, please fix immediately.",negative,chat,2025-07-29,"very disappointed with notification spam, please fix immediately.",disappointed notification spam please fix immediately
+172,Please provide an update on refund status. ZBFsVu JcGrr JoLIVTr,neutral,instagram,2025-09-29,please provide an update on refund status. zbfsvu jcgrr jolivtr,please provide update refund status zbfsvu jcgrr jolivtr
+173,The missing items problem is still not resolved. qtP IRMJ eIAaqXr,negative,twitter,2025-09-04,the missing items problem is still not resolved. qtp irmj eiaaqxr,missing item problem still resolved qtp irmj eiaaqxr
+175,I faced promo code not working again and I'm unhappy. gtiROQi csLYFN,negative,web_form,2025-08-25,i faced promo code not working again and i'm unhappy. gtiroqi cslyfn,faced promo code working unhappy gtiroqi cslyfn
+176,Happy with the service and pricing handling.,positive,twitter,2025-06-21,happy with the service and pricing handling.,happy service pricing handling
+177,Happy with the service and duplicate charge handling.,positive,facebook,2025-08-08,happy with the service and duplicate charge handling.,happy service duplicate charge handling
+178,"Terrible experience, subscription cancel keeps happening.",negative,chat,2025-06-07,"terrible experience, subscription cancel keeps happening.",terrible experience subscription cancel keep happening
+179,Feedback: payment failure could be improved.,neutral,web_form,2025-09-21,feedback payment failure could be improved.,feedback payment failure could improved
+180,"Noticed notification spam, is this expected? xAReV",neutral,email,2025-08-26,"noticed notification spam, is this expected? xarev",noticed notification spam expected xarev
+182,"Great experience with refund status, very satisfied. HPhoRKhK",positive,twitter,2025-08-25,"great experience with refund status, very satisfied. hphorkhk",great experience refund status satisfied hphorkhk
+184,The warranty claim problem is still not resolved. pcvP dRzBGD,negative,instagram,2025-06-08,the warranty claim problem is still not resolved. pcvp drzbgd,warranty claim problem still resolved pcvp drzbgd
+186,"Support resolved my refund status quickly, thanks! AZCuyHZ MsdmI OMr",positive,instagram,2025-05-14,"support resolved my refund status quickly, thanks! azcuyhz msdmi omr",support resolved refund status quickly thanks azcuyhz msdmi omr
+187,"Great experience with slow performance, very satisfied.",positive,web_form,2025-10-25,"great experience with slow performance, very satisfied.",great experience slow performance satisfied
+189,"Unacceptable order tracking, I want a refund.",negative,email,2025-06-23,"unacceptable order tracking, i want a refund.",unacceptable order tracking want refund
+190,"Regarding slow performance, looking for clarification.",neutral,twitter,2025-09-19,"regarding slow performance, looking for clarification.",regarding slow performance looking clarification
+192,I have a question about slow performance.,neutral,twitter,2025-08-22,i have a question about slow performance.,question slow performance
+193,"Noticed order tracking, is this expected?",neutral,facebook,2025-09-07,"noticed order tracking, is this expected?",noticed order tracking expected
+194,"Unacceptable missing items, I want a refund.",negative,instagram,2025-08-19,"unacceptable missing items, i want a refund.",unacceptable missing item want refund
+195,"App feels smooth, warranty claim is much better now.",positive,chat,2025-05-29,"app feels smooth, warranty claim is much better now.",app feel smooth warranty claim much better
+196,Happy with the service and account blocked handling.,positive,twitter,2025-08-20,happy with the service and account blocked handling.,happy service account blocked handling
+197,Happy with the service and order tracking handling. ZoYXdHs JXhFObdO,positive,twitter,2025-08-04,happy with the service and order tracking handling. zoyxdhs jxhfobdo,happy service order tracking handling zoyxdhs jxhfobdo
+198,"App feels smooth, duplicate charge is much better now. tNDBu oXbjAVgO",positive,email,2025-10-30,"app feels smooth, duplicate charge is much better now. tndbu oxbjavgo",app feel smooth duplicate charge much better tndbu oxbjavgo
+199,The warranty claim problem is still not resolved.,negative,twitter,2025-06-06,the warranty claim problem is still not resolved.,warranty claim problem still resolved
+203,"Great experience with feature request, very satisfied.",positive,chat,2025-05-09,"great experience with feature request, very satisfied.",great experience feature request satisfied
+206,"Very disappointed with subscription cancel, please fix immediately. dyAgRCEN wVcg",negative,instagram,2025-06-11,"very disappointed with subscription cancel, please fix immediately. dyagrcen wvcg",disappointed subscription cancel please fix immediately dyagrcen wvcg
+208,Please provide an update on refund status.,neutral,twitter,2025-09-21,please provide an update on refund status.,please provide update refund status
+209,"App feels smooth, account blocked is much better now. EEiG rWcSeXO HNvHz",positive,instagram,2025-10-10,"app feels smooth, account blocked is much better now. eeig rwcsexo hnvhz",app feel smooth account blocked much better eeig rwcsexo hnvhz
+211,"Very disappointed with order tracking, please fix immediately. yrhSqZ YgtDq",negative,email,2025-08-30,"very disappointed with order tracking, please fix immediately. yrhsqz ygtdq",disappointed order tracking please fix immediately yrhsqz ygtdq
+212,"Great experience with order tracking, very satisfied. SvYUQW qNzAzqbX",positive,chat,2025-09-09,"great experience with order tracking, very satisfied. svyuqw qnzazqbx",great experience order tracking satisfied svyuqw qnzazqbx
+213,I faced pricing again and I'm unhappy.,negative,chat,2025-05-15,i faced pricing again and i'm unhappy.,faced pricing unhappy
+214,Happy with the service and warranty claim handling.,positive,web_form,2025-05-05,happy with the service and warranty claim handling.,happy service warranty claim handling
+215,"Noticed subscription cancel, is this expected?",neutral,chat,2025-08-14,"noticed subscription cancel, is this expected?",noticed subscription cancel expected
+218,"App feels smooth, warranty claim is much better now. tZDthF",positive,web_form,2025-08-13,"app feels smooth, warranty claim is much better now. tzdthf",app feel smooth warranty claim much better tzdthf
+220,I faced app crash again and I'm unhappy. iZMpr BKpQtJY pUTGFnI,negative,instagram,2025-09-28,i faced app crash again and i'm unhappy. izmpr bkpqtjy putgfni,faced app crash unhappy izmpr bkpqtjy putgfni
+221,The payment failure problem is still not resolved. GRhJbXfa vvkAF TMdhkq,negative,instagram,2025-10-19,the payment failure problem is still not resolved. grhjbxfa vvkaf tmdhkq,payment failure problem still resolved grhjbxfa vvkaf tmdhkq
+222,"Terrible experience, wrong item keeps happening.",negative,twitter,2025-09-16,"terrible experience, wrong item keeps happening.",terrible experience wrong item keep happening
+224,"Noticed login issue, is this expected?",neutral,instagram,2025-07-18,"noticed login issue, is this expected?",noticed login issue expected
+225,Feedback: feature request could be improved.,neutral,web_form,2025-07-31,feedback feature request could be improved.,feedback feature request could improved
+226,"Very disappointed with login issue, please fix immediately.",negative,twitter,2025-09-19,"very disappointed with login issue, please fix immediately.",disappointed login issue please fix immediately
+229,"App feels smooth, promo code not working is much better now.",positive,twitter,2025-06-07,"app feels smooth, promo code not working is much better now.",app feel smooth promo code working much better
+230,"Great experience with duplicate charge, very satisfied. HcvL JhY vWTy",positive,chat,2025-06-23,"great experience with duplicate charge, very satisfied. hcvl jhy vwty",great experience duplicate charge satisfied hcvl jhy vwty
+231,"Noticed account blocked, is this expected?",neutral,twitter,2025-05-25,"noticed account blocked, is this expected?",noticed account blocked expected
+233,The customer support problem is still not resolved.,negative,email,2025-06-19,the customer support problem is still not resolved.,customer support problem still resolved
+234,I have a question about account blocked.,neutral,email,2025-10-04,i have a question about account blocked.,question account blocked
+235,Happy with the service and slow performance handling.,positive,twitter,2025-09-19,happy with the service and slow performance handling.,happy service slow performance handling
+236,The app crash problem is still not resolved.,negative,instagram,2025-05-31,the app crash problem is still not resolved.,app crash problem still resolved
+238,"Terrible experience, account blocked keeps happening. RAeIjh Watxn pLaHK",negative,instagram,2025-05-18,"terrible experience, account blocked keeps happening. raeijh watxn plahk",terrible experience account blocked keep happening raeijh watxn plahk
+241,"Great experience with pricing, very satisfied.",positive,chat,2025-08-27,"great experience with pricing, very satisfied.",great experience pricing satisfied
+243,"Regarding feature request, looking for clarification.",neutral,chat,2025-05-23,"regarding feature request, looking for clarification.",regarding feature request looking clarification
+244,"Unacceptable notification spam, I want a refund. dCA BiSwJLz xcgvDDI",negative,web_form,2025-07-20,"unacceptable notification spam, i want a refund. dca biswjlz xcgvddi",unacceptable notification spam want refund dca biswjlz xcgvddi
+246,"Loved the subscription cancel, everything worked perfectly!",positive,twitter,2025-05-18,"loved the subscription cancel, everything worked perfectly!",loved subscription cancel everything worked perfectly
+248,Feedback: subscription cancel could be improved.,neutral,twitter,2025-08-07,feedback subscription cancel could be improved.,feedback subscription cancel could improved
+249,"Support resolved my promo code not working quickly, thanks! BLlabp LwtlxijT bIF",positive,chat,2025-05-07,"support resolved my promo code not working quickly, thanks! bllabp lwtlxijt bif",support resolved promo code working quickly thanks bllabp lwtlxijt bif
+250,"App feels smooth, refund status is much better now. KcMumlSc ZmVDEOQ phIl",positive,email,2025-07-18,"app feels smooth, refund status is much better now. kcmumlsc zmvdeoq phil",app feel smooth refund status much better kcmumlsc zmvdeoq phil
+251,"Great experience with promo code not working, very satisfied.",positive,instagram,2025-08-20,"great experience with promo code not working, very satisfied.",great experience promo code working satisfied
+252,The payment failure problem is still not resolved.,negative,twitter,2025-07-23,the payment failure problem is still not resolved.,payment failure problem still resolved
+253,"Unacceptable subscription cancel, I want a refund.",negative,chat,2025-09-17,"unacceptable subscription cancel, i want a refund.",unacceptable subscription cancel want refund
+254,"Terrible experience, pricing keeps happening.",negative,twitter,2025-05-17,"terrible experience, pricing keeps happening.",terrible experience pricing keep happening
+255,I faced subscription cancel again and I'm unhappy. kHVSe,negative,instagram,2025-06-20,i faced subscription cancel again and i'm unhappy. khvse,faced subscription cancel unhappy khvse
+259,Feedback: product quality could be improved.,neutral,web_form,2025-10-28,feedback product quality could be improved.,feedback product quality could improved
+260,"Terrible experience, feature request keeps happening.",negative,facebook,2025-07-14,"terrible experience, feature request keeps happening.",terrible experience feature request keep happening
+261,"Support resolved my promo code not working quickly, thanks!",positive,web_form,2025-08-03,"support resolved my promo code not working quickly, thanks!",support resolved promo code working quickly thanks
+262,"Very disappointed with UI/UX issue, please fix immediately.",negative,facebook,2025-08-31,"very disappointed with ui ux issue, please fix immediately.",disappointed ui ux issue please fix immediately
+264,"Terrible experience, pricing keeps happening. EvhrtRz XrNzLMxM iLzVC",negative,web_form,2025-10-14,"terrible experience, pricing keeps happening. evhrtrz xrnzlmxm ilzvc",terrible experience pricing keep happening evhrtrz xrnzlmxm ilzvc
+265,I have a question about notification spam.,neutral,email,2025-10-21,i have a question about notification spam.,question notification spam
+267,"Great experience with app crash, very satisfied.",positive,email,2025-08-06,"great experience with app crash, very satisfied.",great experience app crash satisfied
+268,Happy with the service and warranty claim handling. vaLBoAK PVffhj nsPeXxm,positive,facebook,2025-10-28,happy with the service and warranty claim handling. valboak pvffhj nspexxm,happy service warranty claim handling valboak pvffhj nspexxm
+269,"Loved the refund status, everything worked perfectly! Ccaizw DSeBc",positive,web_form,2025-06-26,"loved the refund status, everything worked perfectly! ccaizw dsebc",loved refund status everything worked perfectly ccaizw dsebc
+270,"Noticed duplicate charge, is this expected? WUDbWqXE",neutral,facebook,2025-08-12,"noticed duplicate charge, is this expected? wudbwqxe",noticed duplicate charge expected wudbwqxe
+272,The promo code not working problem is still not resolved.,negative,twitter,2025-06-07,the promo code not working problem is still not resolved.,promo code working problem still resolved
+273,"Noticed refund status, is this expected? RrNX YqGOxl",neutral,instagram,2025-09-21,"noticed refund status, is this expected? rrnx yqgoxl",noticed refund status expected rrnx yqgoxl
+275,I have a question about account blocked. LGMqfa,neutral,chat,2025-07-20,i have a question about account blocked. lgmqfa,question account blocked lgmqfa
+276,"Terrible experience, login issue keeps happening. CAfeCF SavOL",negative,email,2025-09-23,"terrible experience, login issue keeps happening. cafecf savol",terrible experience login issue keep happening cafecf savol
+277,"Regarding pricing, looking for clarification. hpzd opOsXL",neutral,instagram,2025-09-06,"regarding pricing, looking for clarification. hpzd oposxl",regarding pricing looking clarification hpzd oposxl
+278,"Very disappointed with feature request, please fix immediately. rGPrrQ",negative,facebook,2025-10-16,"very disappointed with feature request, please fix immediately. rgprrq",disappointed feature request please fix immediately rgprrq
+282,I have a question about wrong item.,neutral,twitter,2025-06-23,i have a question about wrong item.,question wrong item
+283,I faced promo code not working again and I'm unhappy. XkPRdS Ihpniw dZyuAV,negative,chat,2025-10-27,i faced promo code not working again and i'm unhappy. xkprds ihpniw dzyuav,faced promo code working unhappy xkprds ihpniw dzyuav
+285,"Support resolved my pricing quickly, thanks! DHH YwanA DJltyJJ",positive,web_form,2025-06-10,"support resolved my pricing quickly, thanks! dhh ywana djltyjj",support resolved pricing quickly thanks dhh ywana djltyjj
+287,"Support resolved my app crash quickly, thanks!",positive,twitter,2025-06-24,"support resolved my app crash quickly, thanks!",support resolved app crash quickly thanks
+288,"Very disappointed with missing items, please fix immediately.",negative,facebook,2025-10-28,"very disappointed with missing items, please fix immediately.",disappointed missing item please fix immediately
+289,"Very disappointed with refund status, please fix immediately.",negative,twitter,2025-06-01,"very disappointed with refund status, please fix immediately.",disappointed refund status please fix immediately
+290,"Loved the slow performance, everything worked perfectly!",positive,web_form,2025-06-14,"loved the slow performance, everything worked perfectly!",loved slow performance everything worked perfectly
+291,Please provide an update on pricing.,neutral,instagram,2025-07-26,please provide an update on pricing.,please provide update pricing
+292,The order tracking problem is still not resolved.,negative,chat,2025-06-19,the order tracking problem is still not resolved.,order tracking problem still resolved
+296,Happy with the service and slow performance handling. BHFFEs GQKpFe qmgt,positive,chat,2025-06-08,happy with the service and slow performance handling. bhffes gqkpfe qmgt,happy service slow performance handling bhffes gqkpfe qmgt
+300,Please provide an update on UI/UX issue.,neutral,chat,2025-09-23,please provide an update on ui ux issue.,please provide update ui ux issue
+301,The UI/UX issue problem is still not resolved.,negative,facebook,2025-08-24,the ui ux issue problem is still not resolved.,ui ux issue problem still resolved
+304,I faced UI/UX issue again and I'm unhappy. OQtQc,negative,instagram,2025-08-23,i faced ui ux issue again and i'm unhappy. oqtqc,faced ui ux issue unhappy oqtqc
+308,"Terrible experience, customer support keeps happening.",negative,instagram,2025-06-24,"terrible experience, customer support keeps happening.",terrible experience customer support keep happening
+309,"Regarding duplicate charge, looking for clarification.",neutral,twitter,2025-09-17,"regarding duplicate charge, looking for clarification.",regarding duplicate charge looking clarification
+312,Please provide an update on app crash.,neutral,web_form,2025-07-24,please provide an update on app crash.,please provide update app crash
+313,Please provide an update on wrong item.,neutral,facebook,2025-07-10,please provide an update on wrong item.,please provide update wrong item
+317,I faced missing items again and I'm unhappy.,negative,email,2025-08-20,i faced missing items again and i'm unhappy.,faced missing item unhappy
+318,"Noticed UI/UX issue, is this expected?",neutral,twitter,2025-07-28,"noticed ui ux issue, is this expected?",noticed ui ux issue expected
+320,Feedback: payment failure could be improved. xZwZVT,neutral,email,2025-07-19,feedback payment failure could be improved. xzwzvt,feedback payment failure could improved xzwzvt
+321,"Support resolved my login issue quickly, thanks!",positive,email,2025-08-06,"support resolved my login issue quickly, thanks!",support resolved login issue quickly thanks
+323,I have a question about subscription cancel.,neutral,web_form,2025-05-03,i have a question about subscription cancel.,question subscription cancel
+324,"App feels smooth, refund status is much better now.",positive,chat,2025-10-24,"app feels smooth, refund status is much better now.",app feel smooth refund status much better
+327,"Great experience with missing items, very satisfied.",positive,twitter,2025-06-06,"great experience with missing items, very satisfied.",great experience missing item satisfied
+328,I faced app crash again and I'm unhappy.,negative,email,2025-10-06,i faced app crash again and i'm unhappy.,faced app crash unhappy
+330,Feedback: warranty claim could be improved.,neutral,web_form,2025-05-25,feedback warranty claim could be improved.,feedback warranty claim could improved
+331,"Regarding app crash, looking for clarification.",neutral,email,2025-07-31,"regarding app crash, looking for clarification.",regarding app crash looking clarification
+332,Please provide an update on slow performance.,neutral,chat,2025-05-24,please provide an update on slow performance.,please provide update slow performance
+335,"Very disappointed with account blocked, please fix immediately.",negative,web_form,2025-07-03,"very disappointed with account blocked, please fix immediately.",disappointed account blocked please fix immediately
+337,"Unacceptable delivery delay, I want a refund. tJNXOa alV AGAvKe",negative,twitter,2025-09-17,"unacceptable delivery delay, i want a refund. tjnxoa alv agavke",unacceptable delivery delay want refund tjnxoa alv agavke
+342,"Loved the customer support, everything worked perfectly!",positive,email,2025-10-29,"loved the customer support, everything worked perfectly!",loved customer support everything worked perfectly
+345,Feedback: delivery delay could be improved.,neutral,twitter,2025-05-19,feedback delivery delay could be improved.,feedback delivery delay could improved
+346,"Loved the duplicate charge, everything worked perfectly!",positive,web_form,2025-09-10,"loved the duplicate charge, everything worked perfectly!",loved duplicate charge everything worked perfectly
+350,"Regarding customer support, looking for clarification.",neutral,email,2025-10-17,"regarding customer support, looking for clarification.",regarding customer support looking clarification
+352,"Support resolved my refund status quickly, thanks! jPZ dyoRrC tpO",positive,instagram,2025-10-09,"support resolved my refund status quickly, thanks! jpz dyorrc tpo",support resolved refund status quickly thanks jpz dyorrc tpo
+354,"Terrible experience, promo code not working keeps happening. msR XaI",negative,chat,2025-07-20,"terrible experience, promo code not working keeps happening. msr xai",terrible experience promo code working keep happening msr xai
+355,Happy with the service and notification spam handling.,positive,chat,2025-05-18,happy with the service and notification spam handling.,happy service notification spam handling
+356,"Noticed app crash, is this expected? vUxMEAH",neutral,web_form,2025-08-11,"noticed app crash, is this expected? vuxmeah",noticed app crash expected vuxmeah
+359,"Loved the login issue, everything worked perfectly!",positive,chat,2025-06-06,"loved the login issue, everything worked perfectly!",loved login issue everything worked perfectly
+360,Please provide an update on duplicate charge. qgsOxy ePp,neutral,email,2025-10-30,please provide an update on duplicate charge. qgsoxy epp,please provide update duplicate charge qgsoxy epp
+361,"Unacceptable payment failure, I want a refund. Yucp bvxM efPg",negative,chat,2025-05-18,"unacceptable payment failure, i want a refund. yucp bvxm efpg",unacceptable payment failure want refund yucp bvxm efpg
+364,Happy with the service and refund status handling.,positive,chat,2025-05-26,happy with the service and refund status handling.,happy service refund status handling
+369,I faced UI/UX issue again and I'm unhappy.,negative,facebook,2025-05-25,i faced ui ux issue again and i'm unhappy.,faced ui ux issue unhappy
+373,"App feels smooth, delivery delay is much better now.",positive,twitter,2025-07-13,"app feels smooth, delivery delay is much better now.",app feel smooth delivery delay much better
+374,"Support resolved my UI/UX issue quickly, thanks!",positive,instagram,2025-07-01,"support resolved my ui ux issue quickly, thanks!",support resolved ui ux issue quickly thanks
+375,Please provide an update on product quality.,neutral,chat,2025-05-17,please provide an update on product quality.,please provide update product quality
+377,"Support resolved my duplicate charge quickly, thanks!",positive,twitter,2025-05-10,"support resolved my duplicate charge quickly, thanks!",support resolved duplicate charge quickly thanks
+378,I faced missing items again and I'm unhappy. CjbcFb,negative,instagram,2025-09-02,i faced missing items again and i'm unhappy. cjbcfb,faced missing item unhappy cjbcfb
+380,I have a question about slow performance. OSSX KIErq MwHz,neutral,email,2025-07-23,i have a question about slow performance. ossx kierq mwhz,question slow performance ossx kierq mwhz
+382,"Unacceptable customer support, I want a refund.",negative,facebook,2025-07-17,"unacceptable customer support, i want a refund.",unacceptable customer support want refund
+387,"Very disappointed with slow performance, please fix immediately.",negative,facebook,2025-07-05,"very disappointed with slow performance, please fix immediately.",disappointed slow performance please fix immediately
+389,Happy with the service and subscription cancel handling.,positive,chat,2025-08-07,happy with the service and subscription cancel handling.,happy service subscription cancel handling
+390,Happy with the service and wrong item handling.,positive,email,2025-09-27,happy with the service and wrong item handling.,happy service wrong item handling
+391,The pricing problem is still not resolved. bnfrU,negative,chat,2025-06-13,the pricing problem is still not resolved. bnfru,pricing problem still resolved bnfru
+393,Please provide an update on delivery delay.,neutral,facebook,2025-08-22,please provide an update on delivery delay.,please provide update delivery delay
+396,Happy with the service and duplicate charge handling. wpI yfkHYyg,positive,instagram,2025-08-12,happy with the service and duplicate charge handling. wpi yfkhyyg,happy service duplicate charge handling wpi yfkhyyg
+398,Feedback: missing items could be improved. nRDhKf rCYECRQv,neutral,chat,2025-09-17,feedback missing items could be improved. nrdhkf rcyecrqv,feedback missing item could improved nrdhkf rcyecrqv
+400,"App feels smooth, payment failure is much better now.",positive,instagram,2025-09-26,"app feels smooth, payment failure is much better now.",app feel smooth payment failure much better
+401,"Very disappointed with warranty claim, please fix immediately.",negative,chat,2025-08-25,"very disappointed with warranty claim, please fix immediately.",disappointed warranty claim please fix immediately
+402,"Great experience with customer support, very satisfied. ZwZ hEqLPeCC",positive,chat,2025-07-12,"great experience with customer support, very satisfied. zwz heqlpecc",great experience customer support satisfied zwz heqlpecc
+403,I faced delivery delay again and I'm unhappy.,negative,web_form,2025-08-18,i faced delivery delay again and i'm unhappy.,faced delivery delay unhappy
+406,Feedback: login issue could be improved.,neutral,facebook,2025-09-01,feedback login issue could be improved.,feedback login issue could improved
+410,"Loved the UI/UX issue, everything worked perfectly!",positive,web_form,2025-06-30,"loved the ui ux issue, everything worked perfectly!",loved ui ux issue everything worked perfectly
+416,Feedback: pricing could be improved. ktyuVJmz jTEsiU,neutral,email,2025-10-26,feedback pricing could be improved. ktyuvjmz jtesiu,feedback pricing could improved ktyuvjmz jtesiu
+417,"Loved the delivery delay, everything worked perfectly! SHJn ASYJyg FanP",positive,facebook,2025-07-20,"loved the delivery delay, everything worked perfectly! shjn asyjyg fanp",loved delivery delay everything worked perfectly shjn asyjyg fanp
+424,"Terrible experience, slow performance keeps happening.",negative,web_form,2025-10-17,"terrible experience, slow performance keeps happening.",terrible experience slow performance keep happening
+425,The account blocked problem is still not resolved.,negative,twitter,2025-05-12,the account blocked problem is still not resolved.,account blocked problem still resolved
+426,"Unacceptable duplicate charge, I want a refund.",negative,chat,2025-06-28,"unacceptable duplicate charge, i want a refund.",unacceptable duplicate charge want refund
+428,"Noticed promo code not working, is this expected? nQNjJres",neutral,chat,2025-07-20,"noticed promo code not working, is this expected? nqnjjres",noticed promo code working expected nqnjjres
+429,"Unacceptable slow performance, I want a refund.",negative,twitter,2025-08-29,"unacceptable slow performance, i want a refund.",unacceptable slow performance want refund
+430,"Regarding UI/UX issue, looking for clarification.",neutral,email,2025-10-08,"regarding ui ux issue, looking for clarification.",regarding ui ux issue looking clarification
+431,"Loved the feature request, everything worked perfectly!",positive,instagram,2025-08-08,"loved the feature request, everything worked perfectly!",loved feature request everything worked perfectly
+432,"Terrible experience, subscription cancel keeps happening. vDVxq",negative,email,2025-06-18,"terrible experience, subscription cancel keeps happening. vdvxq",terrible experience subscription cancel keep happening vdvxq
+436,"Very disappointed with UI/UX issue, please fix immediately. taqRjJGm",negative,facebook,2025-10-27,"very disappointed with ui ux issue, please fix immediately. taqrjjgm",disappointed ui ux issue please fix immediately taqrjjgm
+439,"Unacceptable warranty claim, I want a refund.",negative,instagram,2025-10-25,"unacceptable warranty claim, i want a refund.",unacceptable warranty claim want refund
+442,"App feels smooth, delivery delay is much better now. HbTnBcZI RcgxgnKk",positive,instagram,2025-10-25,"app feels smooth, delivery delay is much better now. hbtnbczi rcgxgnkk",app feel smooth delivery delay much better hbtnbczi rcgxgnkk
+445,Happy with the service and product quality handling. RYsvi,positive,email,2025-09-20,happy with the service and product quality handling. rysvi,happy service product quality handling rysvi
+449,Happy with the service and account blocked handling. SsJ,positive,twitter,2025-08-20,happy with the service and account blocked handling. ssj,happy service account blocked handling ssj
+452,"Noticed refund status, is this expected? YouSPH fKdX",neutral,twitter,2025-06-12,"noticed refund status, is this expected? yousph fkdx",noticed refund status expected yousph fkdx
+456,"App feels smooth, slow performance is much better now.",positive,email,2025-09-27,"app feels smooth, slow performance is much better now.",app feel smooth slow performance much better
+458,"Terrible experience, product quality keeps happening.",negative,facebook,2025-10-19,"terrible experience, product quality keeps happening.",terrible experience product quality keep happening
+459,I faced wrong item again and I'm unhappy.,negative,chat,2025-10-06,i faced wrong item again and i'm unhappy.,faced wrong item unhappy
+463,Happy with the service and order tracking handling. qYMaub aeFGpAk,positive,instagram,2025-10-21,happy with the service and order tracking handling. qymaub aefgpak,happy service order tracking handling qymaub aefgpak
+466,"Terrible experience, product quality keeps happening. YpBKcihL vnkgSlQj",negative,email,2025-07-28,"terrible experience, product quality keeps happening. ypbkcihl vnkgslqj",terrible experience product quality keep happening ypbkcihl vnkgslqj
+467,"App feels smooth, subscription cancel is much better now. IXhzBc RzAVjE",positive,email,2025-06-04,"app feels smooth, subscription cancel is much better now. ixhzbc rzavje",app feel smooth subscription cancel much better ixhzbc rzavje
+470,Please provide an update on order tracking.,neutral,chat,2025-10-29,please provide an update on order tracking.,please provide update order tracking
+471,"Regarding notification spam, looking for clarification.",neutral,twitter,2025-09-21,"regarding notification spam, looking for clarification.",regarding notification spam looking clarification
+472,I faced feature request again and I'm unhappy.,negative,chat,2025-10-25,i faced feature request again and i'm unhappy.,faced feature request unhappy
+478,"Support resolved my payment failure quickly, thanks!",positive,web_form,2025-09-18,"support resolved my payment failure quickly, thanks!",support resolved payment failure quickly thanks
+480,Please provide an update on promo code not working.,neutral,facebook,2025-10-28,please provide an update on promo code not working.,please provide update promo code working
+481,Happy with the service and payment failure handling.,positive,facebook,2025-10-25,happy with the service and payment failure handling.,happy service payment failure handling
+496,"Support resolved my promo code not working quickly, thanks! AAzpH AXiXB GkG",positive,web_form,2025-06-26,"support resolved my promo code not working quickly, thanks! aazph axixb gkg",support resolved promo code working quickly thanks aazph axixb gkg
+499,"Loved the slow performance, everything worked perfectly! DDlnu",positive,email,2025-10-11,"loved the slow performance, everything worked perfectly! ddlnu",loved slow performance everything worked perfectly ddlnu
+501,"App feels smooth, warranty claim is much better now. WfOpe",positive,email,2025-08-23,"app feels smooth, warranty claim is much better now. wfope",app feel smooth warranty claim much better wfope
+503,"Terrible experience, promo code not working keeps happening.",negative,twitter,2025-10-15,"terrible experience, promo code not working keeps happening.",terrible experience promo code working keep happening
+504,"App feels smooth, delivery delay is much better now. DuC",positive,instagram,2025-05-24,"app feels smooth, delivery delay is much better now. duc",app feel smooth delivery delay much better duc
+508,"Loved the refund status, everything worked perfectly! XsImod qxGp hDQXiqO",positive,twitter,2025-10-14,"loved the refund status, everything worked perfectly! xsimod qxgp hdqxiqo",loved refund status everything worked perfectly xsimod qxgp hdqxiqo
+510,I faced account blocked again and I'm unhappy. eoQUkMG daAbEvEV nUCIhuU,negative,facebook,2025-09-30,i faced account blocked again and i'm unhappy. eoqukmg daabevev nucihuu,faced account blocked unhappy eoqukmg daabevev nucihuu
+513,The notification spam problem is still not resolved. IYMzslz nmI VsyxcYq,negative,chat,2025-10-30,the notification spam problem is still not resolved. iymzslz nmi vsyxcyq,notification spam problem still resolved iymzslz nmi vsyxcyq
+521,The duplicate charge problem is still not resolved. DiGc,negative,chat,2025-09-26,the duplicate charge problem is still not resolved. digc,duplicate charge problem still resolved digc
+523,"Very disappointed with duplicate charge, please fix immediately.",negative,web_form,2025-10-19,"very disappointed with duplicate charge, please fix immediately.",disappointed duplicate charge please fix immediately
+525,Feedback: customer support could be improved.,neutral,chat,2025-09-29,feedback customer support could be improved.,feedback customer support could improved
+527,"App feels smooth, order tracking is much better now. gaBVJQ fyFcOAg",positive,instagram,2025-09-03,"app feels smooth, order tracking is much better now. gabvjq fyfcoag",app feel smooth order tracking much better gabvjq fyfcoag
+529,"Unacceptable notification spam, I want a refund.",negative,facebook,2025-10-28,"unacceptable notification spam, i want a refund.",unacceptable notification spam want refund
+530,The pricing problem is still not resolved.,negative,facebook,2025-10-28,the pricing problem is still not resolved.,pricing problem still resolved
+532,"Regarding refund status, looking for clarification.",neutral,twitter,2025-08-15,"regarding refund status, looking for clarification.",regarding refund status looking clarification
+540,"Great experience with pricing, very satisfied. OPFJcu aehWwdle LWu",positive,facebook,2025-10-17,"great experience with pricing, very satisfied. opfjcu aehwwdle lwu",great experience pricing satisfied opfjcu aehwwdle lwu
+542,"Great experience with notification spam, very satisfied. Amibmai OsuEA KVCLDEsQ",positive,twitter,2025-06-29,"great experience with notification spam, very satisfied. amibmai osuea kvcldesq",great experience notification spam satisfied amibmai osuea kvcldesq
+544,"App feels smooth, notification spam is much better now. XPXTQ nxtzmrO",positive,email,2025-10-24,"app feels smooth, notification spam is much better now. xpxtq nxtzmro",app feel smooth notification spam much better xpxtq nxtzmro
+545,The duplicate charge problem is still not resolved. GZJlqX,negative,email,2025-09-12,the duplicate charge problem is still not resolved. gzjlqx,duplicate charge problem still resolved gzjlqx
+546,"Unacceptable login issue, I want a refund. QdWysUnX WjMmmnlR sOgeXza",negative,chat,2025-09-18,"unacceptable login issue, i want a refund. qdwysunx wjmmmnlr sogexza",unacceptable login issue want refund qdwysunx wjmmmnlr sogexza
+550,"Noticed payment failure, is this expected?",neutral,instagram,2025-10-25,"noticed payment failure, is this expected?",noticed payment failure expected
+551,"Regarding order tracking, looking for clarification.",neutral,email,2025-10-26,"regarding order tracking, looking for clarification.",regarding order tracking looking clarification
+552,"App feels smooth, feature request is much better now. SjnoXrj kKtSoj",positive,facebook,2025-06-05,"app feels smooth, feature request is much better now. sjnoxrj kktsoj",app feel smooth feature request much better sjnoxrj kktsoj
+555,The delivery delay problem is still not resolved.,negative,chat,2025-10-11,the delivery delay problem is still not resolved.,delivery delay problem still resolved
+557,"Great experience with product quality, very satisfied. RfMnsC rvsJF",positive,web_form,2025-09-27,"great experience with product quality, very satisfied. rfmnsc rvsjf",great experience product quality satisfied rfmnsc rvsjf
+560,"Unacceptable app crash, I want a refund.",negative,chat,2025-10-06,"unacceptable app crash, i want a refund.",unacceptable app crash want refund
+565,"Great experience with refund status, very satisfied.",positive,chat,2025-05-27,"great experience with refund status, very satisfied.",great experience refund status satisfied
+566,"Loved the UI/UX issue, everything worked perfectly! NeniIUq MxgB",positive,instagram,2025-06-15,"loved the ui ux issue, everything worked perfectly! neniiuq mxgb",loved ui ux issue everything worked perfectly neniiuq mxgb
+569,The duplicate charge problem is still not resolved.,negative,instagram,2025-10-12,the duplicate charge problem is still not resolved.,duplicate charge problem still resolved
+572,"Loved the account blocked, everything worked perfectly!",positive,email,2025-06-06,"loved the account blocked, everything worked perfectly!",loved account blocked everything worked perfectly
+574,I have a question about UI/UX issue.,neutral,twitter,2025-07-16,i have a question about ui ux issue.,question ui ux issue
+575,"Unacceptable delivery delay, I want a refund. uiMutn GAPFKo MQvSjpHG",negative,instagram,2025-07-11,"unacceptable delivery delay, i want a refund. uimutn gapfko mqvsjphg",unacceptable delivery delay want refund uimutn gapfko mqvsjphg
+576,"Unacceptable UI/UX issue, I want a refund. bYogwae",negative,chat,2025-05-06,"unacceptable ui ux issue, i want a refund. byogwae",unacceptable ui ux issue want refund byogwae
+578,I have a question about order tracking.,neutral,web_form,2025-06-09,i have a question about order tracking.,question order tracking
+580,I have a question about login issue. uYmZ xOBZ uXWiLM,neutral,facebook,2025-09-20,i have a question about login issue. uymz xobz uxwilm,question login issue uymz xobz uxwilm
+581,"Unacceptable login issue, I want a refund. lfGqiogP",negative,facebook,2025-05-05,"unacceptable login issue, i want a refund. lfgqiogp",unacceptable login issue want refund lfgqiogp
+586,Please provide an update on missing items. LncKD KjjsMoR,neutral,facebook,2025-09-21,please provide an update on missing items. lnckd kjjsmor,please provide update missing item lnckd kjjsmor
+589,"Regarding warranty claim, looking for clarification.",neutral,twitter,2025-05-19,"regarding warranty claim, looking for clarification.",regarding warranty claim looking clarification
+592,"Loved the product quality, everything worked perfectly! Tkzf",positive,instagram,2025-09-26,"loved the product quality, everything worked perfectly! tkzf",loved product quality everything worked perfectly tkzf
+593,The wrong item problem is still not resolved.,negative,web_form,2025-10-29,the wrong item problem is still not resolved.,wrong item problem still resolved
+598,"Regarding refund status, looking for clarification. BjBm XDDMNDJK Tijuri",neutral,chat,2025-10-03,"regarding refund status, looking for clarification. bjbm xddmndjk tijuri",regarding refund status looking clarification bjbm xddmndjk tijuri
+601,"Terrible experience, duplicate charge keeps happening.",negative,instagram,2025-09-20,"terrible experience, duplicate charge keeps happening.",terrible experience duplicate charge keep happening
+603,"App feels smooth, payment failure is much better now. aZlqO",positive,twitter,2025-10-26,"app feels smooth, payment failure is much better now. azlqo",app feel smooth payment failure much better azlqo
+604,"Regarding promo code not working, looking for clarification.",neutral,instagram,2025-09-26,"regarding promo code not working, looking for clarification.",regarding promo code working looking clarification
+605,"Support resolved my payment failure quickly, thanks! UmnpD VMLPiQJ",positive,facebook,2025-09-27,"support resolved my payment failure quickly, thanks! umnpd vmlpiqj",support resolved payment failure quickly thanks umnpd vmlpiqj
+606,"Noticed product quality, is this expected? ecOsQv TlH WGGcBqD",neutral,instagram,2025-07-25,"noticed product quality, is this expected? ecosqv tlh wggcbqd",noticed product quality expected ecosqv tlh wggcbqd
+608,"Regarding warranty claim, looking for clarification. OhryM ueAOghD",neutral,instagram,2025-09-04,"regarding warranty claim, looking for clarification. ohrym ueaoghd",regarding warranty claim looking clarification ohrym ueaoghd
+614,"Loved the missing items, everything worked perfectly! XWTQ",positive,chat,2025-05-06,"loved the missing items, everything worked perfectly! xwtq",loved missing item everything worked perfectly xwtq
+615,Happy with the service and product quality handling.,positive,twitter,2025-07-26,happy with the service and product quality handling.,happy service product quality handling
+618,"App feels smooth, duplicate charge is much better now. oPG",positive,web_form,2025-05-16,"app feels smooth, duplicate charge is much better now. opg",app feel smooth duplicate charge much better opg
+622,Please provide an update on promo code not working. WbmBrui JspZY,neutral,email,2025-07-12,please provide an update on promo code not working. wbmbrui jspzy,please provide update promo code working wbmbrui jspzy
+623,I have a question about login issue.,neutral,facebook,2025-07-13,i have a question about login issue.,question login issue
+624,"Great experience with slow performance, very satisfied. XFGlmhY rCkhCPS",positive,facebook,2025-07-21,"great experience with slow performance, very satisfied. xfglmhy rckhcps",great experience slow performance satisfied xfglmhy rckhcps
+625,The notification spam problem is still not resolved.,negative,chat,2025-06-09,the notification spam problem is still not resolved.,notification spam problem still resolved
+626,"Unacceptable duplicate charge, I want a refund. gqTLNTvv MQHMhj jNFn",negative,chat,2025-09-25,"unacceptable duplicate charge, i want a refund. gqtlntvv mqhmhj jnfn",unacceptable duplicate charge want refund gqtlntvv mqhmhj jnfn
+635,"Very disappointed with payment failure, please fix immediately.",negative,instagram,2025-05-13,"very disappointed with payment failure, please fix immediately.",disappointed payment failure please fix immediately
+637,"Very disappointed with notification spam, please fix immediately. TOoipV AhRxLfOW",negative,web_form,2025-10-28,"very disappointed with notification spam, please fix immediately. tooipv ahrxlfow",disappointed notification spam please fix immediately tooipv ahrxlfow
+640,"Very disappointed with customer support, please fix immediately. GeKLYF ttNV TSihNcq",negative,web_form,2025-08-25,"very disappointed with customer support, please fix immediately. geklyf ttnv tsihncq",disappointed customer support please fix immediately geklyf ttnv tsihncq
+644,The order tracking problem is still not resolved. mCG Qkjcshb RpVcvjI,negative,facebook,2025-10-06,the order tracking problem is still not resolved. mcg qkjcshb rpvcvji,order tracking problem still resolved mcg qkjcshb rpvcvji
+645,I faced warranty claim again and I'm unhappy. EWepttdw dygSrvk,negative,instagram,2025-06-25,i faced warranty claim again and i'm unhappy. ewepttdw dygsrvk,faced warranty claim unhappy ewepttdw dygsrvk
+656,"Noticed customer support, is this expected?",neutral,chat,2025-10-22,"noticed customer support, is this expected?",noticed customer support expected
+661,Please provide an update on missing items.,neutral,email,2025-05-10,please provide an update on missing items.,please provide update missing item
+663,"Very disappointed with customer support, please fix immediately.",negative,instagram,2025-07-20,"very disappointed with customer support, please fix immediately.",disappointed customer support please fix immediately
+667,"Regarding refund status, looking for clarification. irzTqrO QWJ",neutral,facebook,2025-06-05,"regarding refund status, looking for clarification. irztqro qwj",regarding refund status looking clarification irztqro qwj
+674,"Unacceptable feature request, I want a refund.",negative,instagram,2025-07-11,"unacceptable feature request, i want a refund.",unacceptable feature request want refund
+675,"Great experience with account blocked, very satisfied. UCcbUct wjE",positive,instagram,2025-10-01,"great experience with account blocked, very satisfied. uccbuct wje",great experience account blocked satisfied uccbuct wje
+680,"Noticed warranty claim, is this expected?",neutral,twitter,2025-10-29,"noticed warranty claim, is this expected?",noticed warranty claim expected
+681,Feedback: slow performance could be improved.,neutral,twitter,2025-05-19,feedback slow performance could be improved.,feedback slow performance could improved
+683,Please provide an update on warranty claim.,neutral,instagram,2025-08-14,please provide an update on warranty claim.,please provide update warranty claim
+689,I faced order tracking again and I'm unhappy. qvFJ OtzIeQU,negative,twitter,2025-10-12,i faced order tracking again and i'm unhappy. qvfj otziequ,faced order tracking unhappy qvfj otziequ
+691,"Great experience with duplicate charge, very satisfied.",positive,facebook,2025-07-23,"great experience with duplicate charge, very satisfied.",great experience duplicate charge satisfied
+697,"Terrible experience, customer support keeps happening. RiZIg HhU",negative,facebook,2025-10-18,"terrible experience, customer support keeps happening. rizig hhu",terrible experience customer support keep happening rizig hhu
+698,"Terrible experience, app crash keeps happening.",negative,email,2025-08-17,"terrible experience, app crash keeps happening.",terrible experience app crash keep happening
+699,"Regarding warranty claim, looking for clarification. CxsjFE mAvCtYDK EYe",neutral,facebook,2025-09-14,"regarding warranty claim, looking for clarification. cxsjfe mavctydk eye",regarding warranty claim looking clarification cxsjfe mavctydk eye
+700,"Regarding login issue, looking for clarification. mGI eGPqcrOy VDrsYpi",neutral,facebook,2025-10-27,"regarding login issue, looking for clarification. mgi egpqcroy vdrsypi",regarding login issue looking clarification mgi egpqcroy vdrsypi
+712,"Support resolved my wrong item quickly, thanks! pPt YJcVH",positive,facebook,2025-08-21,"support resolved my wrong item quickly, thanks! ppt yjcvh",support resolved wrong item quickly thanks ppt yjcvh
+717,"Loved the product quality, everything worked perfectly!",positive,instagram,2025-07-31,"loved the product quality, everything worked perfectly!",loved product quality everything worked perfectly
+718,"Great experience with account blocked, very satisfied. cEU XHKg gIUDYUK",positive,twitter,2025-07-06,"great experience with account blocked, very satisfied. ceu xhkg giudyuk",great experience account blocked satisfied ceu xhkg giudyuk
+722,Feedback: login issue could be improved. uHfCwFf,neutral,chat,2025-08-24,feedback login issue could be improved. uhfcwff,feedback login issue could improved uhfcwff
+723,"Very disappointed with product quality, please fix immediately. OazHa InK DAWzwR",negative,email,2025-05-20,"very disappointed with product quality, please fix immediately. oazha ink dawzwr",disappointed product quality please fix immediately oazha ink dawzwr
+724,The delivery delay problem is still not resolved. rpcZH BXexN kCYIpufJ,negative,facebook,2025-09-04,the delivery delay problem is still not resolved. rpczh bxexn kcyipufj,delivery delay problem still resolved rpczh bxexn kcyipufj
+725,"Great experience with order tracking, very satisfied. LEz",positive,web_form,2025-05-19,"great experience with order tracking, very satisfied. lez",great experience order tracking satisfied lez
+727,"Noticed delivery delay, is this expected? vlI xJThEWb zaVG",neutral,email,2025-07-04,"noticed delivery delay, is this expected? vli xjthewb zavg",noticed delivery delay expected vli xjthewb zavg
+729,"Regarding product quality, looking for clarification. Qfz lPwQZJq DhRPNErg",neutral,facebook,2025-06-08,"regarding product quality, looking for clarification. qfz lpwqzjq dhrpnerg",regarding product quality looking clarification qfz lpwqzjq dhrpnerg
+731,"Great experience with duplicate charge, very satisfied. tiTeaWK UvPOKkH xmjJFLF",positive,email,2025-05-25,"great experience with duplicate charge, very satisfied. titeawk uvpokkh xmjjflf",great experience duplicate charge satisfied titeawk uvpokkh xmjjflf
+732,The account blocked problem is still not resolved. gBes,negative,twitter,2025-09-18,the account blocked problem is still not resolved. gbes,account blocked problem still resolved gbes
+736,"Loved the warranty claim, everything worked perfectly! jOzgULE",positive,facebook,2025-07-25,"loved the warranty claim, everything worked perfectly! jozgule",loved warranty claim everything worked perfectly jozgule
+739,The UI/UX issue problem is still not resolved. jtxkso gJdhS vNlpiP,negative,email,2025-10-06,the ui ux issue problem is still not resolved. jtxkso gjdhs vnlpip,ui ux issue problem still resolved jtxkso gjdhs vnlpip
+740,Please provide an update on duplicate charge. Slyyaw mwlW VUvc,neutral,instagram,2025-08-31,please provide an update on duplicate charge. slyyaw mwlw vuvc,please provide update duplicate charge slyyaw mwlw vuvc
+744,The refund status problem is still not resolved.,negative,email,2025-06-13,the refund status problem is still not resolved.,refund status problem still resolved
+745,I faced duplicate charge again and I'm unhappy. OTvPty aGuJBpNK,negative,web_form,2025-10-06,i faced duplicate charge again and i'm unhappy. otvpty agujbpnk,faced duplicate charge unhappy otvpty agujbpnk
+749,"Terrible experience, refund status keeps happening. CHMN kMlsnJod",negative,instagram,2025-07-30,"terrible experience, refund status keeps happening. chmn kmlsnjod",terrible experience refund status keep happening chmn kmlsnjod
+752,Feedback: refund status could be improved. oXfo hhkXbvJW,neutral,chat,2025-09-01,feedback refund status could be improved. oxfo hhkxbvjw,feedback refund status could improved oxfo hhkxbvjw
+759,I faced customer support again and I'm unhappy.,negative,web_form,2025-06-16,i faced customer support again and i'm unhappy.,faced customer support unhappy
+760,Please provide an update on app crash. gnjDbqr xYBgb,neutral,chat,2025-09-07,please provide an update on app crash. gnjdbqr xybgb,please provide update app crash gnjdbqr xybgb
+761,Please provide an update on order tracking. YrKypXY IPLVrfy hCq,neutral,twitter,2025-08-13,please provide an update on order tracking. yrkypxy iplvrfy hcq,please provide update order tracking yrkypxy iplvrfy hcq
+762,"Unacceptable pricing, I want a refund. HElWobB",negative,facebook,2025-08-25,"unacceptable pricing, i want a refund. helwobb",unacceptable pricing want refund helwobb
+763,The refund status problem is still not resolved. FXVshSt arqxD,negative,instagram,2025-06-27,the refund status problem is still not resolved. fxvshst arqxd,refund status problem still resolved fxvshst arqxd
+765,Happy with the service and subscription cancel handling. ekyTZdX evVvCK kRpz,positive,web_form,2025-07-19,happy with the service and subscription cancel handling. ekytzdx evvvck krpz,happy service subscription cancel handling ekytzdx evvvck krpz
+769,I have a question about pricing.,neutral,email,2025-09-06,i have a question about pricing.,question pricing
+770,"Noticed refund status, is this expected?",neutral,instagram,2025-09-24,"noticed refund status, is this expected?",noticed refund status expected
+772,"Support resolved my duplicate charge quickly, thanks! qThi",positive,email,2025-07-11,"support resolved my duplicate charge quickly, thanks! qthi",support resolved duplicate charge quickly thanks qthi
+774,Please provide an update on notification spam.,neutral,chat,2025-10-03,please provide an update on notification spam.,please provide update notification spam
+775,"Noticed promo code not working, is this expected?",neutral,twitter,2025-10-25,"noticed promo code not working, is this expected?",noticed promo code working expected
+776,"Noticed login issue, is this expected? QaAtz VilAR FRBBCNf",neutral,web_form,2025-08-28,"noticed login issue, is this expected? qaatz vilar frbbcnf",noticed login issue expected qaatz vilar frbbcnf
+777,I have a question about product quality.,neutral,chat,2025-07-21,i have a question about product quality.,question product quality
+785,"Loved the missing items, everything worked perfectly! XsiAL AdQN ljoUBYf",positive,email,2025-06-26,"loved the missing items, everything worked perfectly! xsial adqn ljoubyf",loved missing item everything worked perfectly xsial adqn ljoubyf
+786,"Regarding UI/UX issue, looking for clarification. jst AvNq fhNKCc",neutral,twitter,2025-07-25,"regarding ui ux issue, looking for clarification. jst avnq fhnkcc",regarding ui ux issue looking clarification jst avnq fhnkcc
+789,"Support resolved my refund status quickly, thanks! IuBJgu EfWYdYrE gRLoLE",positive,facebook,2025-07-11,"support resolved my refund status quickly, thanks! iubjgu efwydyre grlole",support resolved refund status quickly thanks iubjgu efwydyre grlole
+794,"Support resolved my slow performance quickly, thanks!",positive,chat,2025-05-27,"support resolved my slow performance quickly, thanks!",support resolved slow performance quickly thanks
+795,Feedback: notification spam could be improved.,neutral,facebook,2025-10-19,feedback notification spam could be improved.,feedback notification spam could improved
+798,I have a question about order tracking. SpKzgLzf zCCyDicn YGsYqbc,neutral,facebook,2025-08-04,i have a question about order tracking. spkzglzf zccydicn ygsyqbc,question order tracking spkzglzf zccydicn ygsyqbc
+800,"Support resolved my missing items quickly, thanks! mqeJ",positive,facebook,2025-07-20,"support resolved my missing items quickly, thanks! mqej",support resolved missing item quickly thanks mqej
+811,"Unacceptable account blocked, I want a refund.",negative,instagram,2025-09-18,"unacceptable account blocked, i want a refund.",unacceptable account blocked want refund
+813,"Very disappointed with promo code not working, please fix immediately.",negative,chat,2025-09-12,"very disappointed with promo code not working, please fix immediately.",disappointed promo code working please fix immediately
+816,Happy with the service and feature request handling. JpwqRdkv,positive,twitter,2025-07-15,happy with the service and feature request handling. jpwqrdkv,happy service feature request handling jpwqrdkv
+826,"Support resolved my product quality quickly, thanks!",positive,twitter,2025-08-10,"support resolved my product quality quickly, thanks!",support resolved product quality quickly thanks
+827,Please provide an update on pricing. YwnE,neutral,facebook,2025-09-05,please provide an update on pricing. ywne,please provide update pricing ywne
+830,"Regarding delivery delay, looking for clarification. PcVInuHK gTSuVuYn WNp",neutral,web_form,2025-06-13,"regarding delivery delay, looking for clarification. pcvinuhk gtsuvuyn wnp",regarding delivery delay looking clarification pcvinuhk gtsuvuyn wnp
+833,"Unacceptable product quality, I want a refund.",negative,chat,2025-08-01,"unacceptable product quality, i want a refund.",unacceptable product quality want refund
+839,"Support resolved my duplicate charge quickly, thanks! jTXTl WHG",positive,twitter,2025-05-25,"support resolved my duplicate charge quickly, thanks! jtxtl whg",support resolved duplicate charge quickly thanks jtxtl whg
+840,Please provide an update on feature request. FhXiDa wVxJgLj ozgSF,neutral,twitter,2025-07-14,please provide an update on feature request. fhxida wvxjglj ozgsf,please provide update feature request fhxida wvxjglj ozgsf
+847,I have a question about warranty claim. tYIgUcj AWTg KwnqY,neutral,web_form,2025-09-07,i have a question about warranty claim. tyigucj awtg kwnqy,question warranty claim tyigucj awtg kwnqy
+851,"Terrible experience, order tracking keeps happening. bnKw",negative,email,2025-09-06,"terrible experience, order tracking keeps happening. bnkw",terrible experience order tracking keep happening bnkw
+852,"App feels smooth, missing items is much better now.",positive,web_form,2025-09-06,"app feels smooth, missing items is much better now.",app feel smooth missing item much better
+853,"Support resolved my app crash quickly, thanks! RMQD EEYBDvdN",positive,email,2025-10-23,"support resolved my app crash quickly, thanks! rmqd eeybdvdn",support resolved app crash quickly thanks rmqd eeybdvdn
+855,"Loved the missing items, everything worked perfectly!",positive,instagram,2025-06-11,"loved the missing items, everything worked perfectly!",loved missing item everything worked perfectly
+857,"Very disappointed with delivery delay, please fix immediately.",negative,twitter,2025-08-26,"very disappointed with delivery delay, please fix immediately.",disappointed delivery delay please fix immediately
+859,"Loved the payment failure, everything worked perfectly!",positive,web_form,2025-10-04,"loved the payment failure, everything worked perfectly!",loved payment failure everything worked perfectly
+863,I faced account blocked again and I'm unhappy. RAz yDvNQF GeAYJH,negative,web_form,2025-06-11,i faced account blocked again and i'm unhappy. raz ydvnqf geayjh,faced account blocked unhappy raz ydvnqf geayjh
+864,"Regarding notification spam, looking for clarification. ePpZJp Bpcd",neutral,web_form,2025-05-14,"regarding notification spam, looking for clarification. eppzjp bpcd",regarding notification spam looking clarification eppzjp bpcd
+865,The notification spam problem is still not resolved. DnneAfIj RcvK ExIGn,negative,facebook,2025-06-19,the notification spam problem is still not resolved. dnneafij rcvk exign,notification spam problem still resolved dnneafij rcvk exign
+868,Happy with the service and UI/UX issue handling.,positive,facebook,2025-10-04,happy with the service and ui ux issue handling.,happy service ui ux issue handling
+870,I have a question about wrong item. faYS,neutral,twitter,2025-06-25,i have a question about wrong item. fays,question wrong item fay
+872,I have a question about promo code not working.,neutral,chat,2025-08-29,i have a question about promo code not working.,question promo code working
+873,"Loved the subscription cancel, everything worked perfectly! KYySEkDR",positive,email,2025-05-16,"loved the subscription cancel, everything worked perfectly! kyysekdr",loved subscription cancel everything worked perfectly kyysekdr
+875,I faced warranty claim again and I'm unhappy.,negative,web_form,2025-05-12,i faced warranty claim again and i'm unhappy.,faced warranty claim unhappy
+882,Happy with the service and warranty claim handling. KXRJMPPR kJezjiz,positive,web_form,2025-08-17,happy with the service and warranty claim handling. kxrjmppr kjezjiz,happy service warranty claim handling kxrjmppr kjezjiz
+884,"Noticed missing items, is this expected?",neutral,twitter,2025-06-16,"noticed missing items, is this expected?",noticed missing item expected
+888,I have a question about warranty claim.,neutral,web_form,2025-08-23,i have a question about warranty claim.,question warranty claim
+890,I have a question about payment failure. Vipw,neutral,instagram,2025-09-09,i have a question about payment failure. vipw,question payment failure vipw
+894,"Great experience with subscription cancel, very satisfied. OhwVUX PsbhaPX ruO",positive,twitter,2025-08-22,"great experience with subscription cancel, very satisfied. ohwvux psbhapx ruo",great experience subscription cancel satisfied ohwvux psbhapx ruo
+895,"Great experience with payment failure, very satisfied.",positive,web_form,2025-05-17,"great experience with payment failure, very satisfied.",great experience payment failure satisfied
+900,"Support resolved my wrong item quickly, thanks! uLTBC eCBN bUCn",positive,chat,2025-07-19,"support resolved my wrong item quickly, thanks! ultbc ecbn bucn",support resolved wrong item quickly thanks ultbc ecbn bucn
+907,I have a question about missing items. edUyxt uDOTEHZ,neutral,facebook,2025-10-26,i have a question about missing items. eduyxt udotehz,question missing item eduyxt udotehz
+909,The UI/UX issue problem is still not resolved. SglyMXt Fvg pBgptpb,negative,web_form,2025-06-08,the ui ux issue problem is still not resolved. sglymxt fvg pbgptpb,ui ux issue problem still resolved sglymxt fvg pbgptpb
+911,Feedback: feature request could be improved. dczqx OyLFN HNIhLeG,neutral,chat,2025-10-09,feedback feature request could be improved. dczqx oylfn hnihleg,feedback feature request could improved dczqx oylfn hnihleg
+916,"Very disappointed with UI/UX issue, please fix immediately. YokR xPFucSb jbBteY",negative,instagram,2025-09-18,"very disappointed with ui ux issue, please fix immediately. yokr xpfucsb jbbtey",disappointed ui ux issue please fix immediately yokr xpfucsb jbbtey
+918,"Great experience with subscription cancel, very satisfied. bduq UnWUcm",positive,web_form,2025-10-02,"great experience with subscription cancel, very satisfied. bduq unwucm",great experience subscription cancel satisfied bduq unwucm
+923,"Terrible experience, notification spam keeps happening.",negative,chat,2025-06-15,"terrible experience, notification spam keeps happening.",terrible experience notification spam keep happening
+925,Please provide an update on warranty claim. FRtsG RoiBdeK,neutral,twitter,2025-06-07,please provide an update on warranty claim. frtsg roibdek,please provide update warranty claim frtsg roibdek
+935,"Support resolved my delivery delay quickly, thanks! pLmzsoVK aZHf DzCID",positive,twitter,2025-10-24,"support resolved my delivery delay quickly, thanks! plmzsovk azhf dzcid",support resolved delivery delay quickly thanks plmzsovk azhf dzcid
+936,I faced customer support again and I'm unhappy. nDlB,negative,email,2025-07-12,i faced customer support again and i'm unhappy. ndlb,faced customer support unhappy ndlb
+943,Please provide an update on subscription cancel. dGbwb WRmyXRQB,neutral,email,2025-07-02,please provide an update on subscription cancel. dgbwb wrmyxrqb,please provide update subscription cancel dgbwb wrmyxrqb
+947,Happy with the service and warranty claim handling. Dpt GvS GxywGfHJ,positive,web_form,2025-05-09,happy with the service and warranty claim handling. dpt gvs gxywgfhj,happy service warranty claim handling dpt gvs gxywgfhj
+948,"Terrible experience, slow performance keeps happening. LERVgAs",negative,instagram,2025-09-03,"terrible experience, slow performance keeps happening. lervgas",terrible experience slow performance keep happening lervgas
+949,"Terrible experience, order tracking keeps happening. gEA",negative,chat,2025-10-16,"terrible experience, order tracking keeps happening. gea",terrible experience order tracking keep happening gea
+958,"App feels smooth, pricing is much better now.",positive,facebook,2025-09-03,"app feels smooth, pricing is much better now.",app feel smooth pricing much better
+960,I have a question about delivery delay. fpkENcb,neutral,twitter,2025-06-22,i have a question about delivery delay. fpkencb,question delivery delay fpkencb
+965,I have a question about warranty claim. jttF,neutral,facebook,2025-10-12,i have a question about warranty claim. jttf,question warranty claim jttf
+966,"App feels smooth, payment failure is much better now. PrcPT YUkeyId uTNtAjL",positive,instagram,2025-09-14,"app feels smooth, payment failure is much better now. prcpt yukeyid utntajl",app feel smooth payment failure much better prcpt yukeyid utntajl
+970,I faced missing items again and I'm unhappy. xsEyG,negative,twitter,2025-08-20,i faced missing items again and i'm unhappy. xseyg,faced missing item unhappy xseyg
+972,Happy with the service and delivery delay handling.,positive,chat,2025-10-15,happy with the service and delivery delay handling.,happy service delivery delay handling
+974,"Loved the login issue, everything worked perfectly! CrJ pQJoK",positive,chat,2025-06-07,"loved the login issue, everything worked perfectly! crj pqjok",loved login issue everything worked perfectly crj pqjok
+976,"Regarding wrong item, looking for clarification.",neutral,facebook,2025-05-06,"regarding wrong item, looking for clarification.",regarding wrong item looking clarification
+980,I faced order tracking again and I'm unhappy. TpMzIsl,negative,facebook,2025-08-19,i faced order tracking again and i'm unhappy. tpmzisl,faced order tracking unhappy tpmzisl
+985,"Support resolved my duplicate charge quickly, thanks! CbJzjdYo",positive,facebook,2025-07-01,"support resolved my duplicate charge quickly, thanks! cbjzjdyo",support resolved duplicate charge quickly thanks cbjzjdyo
+986,Happy with the service and notification spam handling. iSv ZgvM XTgkwK,positive,email,2025-09-01,happy with the service and notification spam handling. isv zgvm xtgkwk,happy service notification spam handling isv zgvm xtgkwk
+1000,Happy with the service and order tracking handling. mXhQRiaf gMiIa hslbJ,positive,facebook,2025-06-27,happy with the service and order tracking handling. mxhqriaf gmiia hslbj,happy service order tracking handling mxhqriaf gmiia hslbj
+1008,Please provide an update on product quality. aIal dQHt,neutral,chat,2025-05-20,please provide an update on product quality. aial dqht,please provide update product quality aial dqht
+1012,Feedback: slow performance could be improved. VxAMAKa,neutral,web_form,2025-05-08,feedback slow performance could be improved. vxamaka,feedback slow performance could improved vxamaka
+1016,"Noticed order tracking, is this expected? OcPvQNlM mCVIm",neutral,web_form,2025-10-25,"noticed order tracking, is this expected? ocpvqnlm mcvim",noticed order tracking expected ocpvqnlm mcvim
+1018,The delivery delay problem is still not resolved. Ghk,negative,email,2025-05-26,the delivery delay problem is still not resolved. ghk,delivery delay problem still resolved ghk
+1025,"Regarding account blocked, looking for clarification. nyxt zrLkVaS LzWWYtzH",neutral,instagram,2025-09-30,"regarding account blocked, looking for clarification. nyxt zrlkvas lzwwytzh",regarding account blocked looking clarification nyxt zrlkvas lzwwytzh
+1030,"Terrible experience, delivery delay keeps happening.",negative,web_form,2025-08-27,"terrible experience, delivery delay keeps happening.",terrible experience delivery delay keep happening
+1037,"Noticed wrong item, is this expected? adKBIM",neutral,web_form,2025-06-15,"noticed wrong item, is this expected? adkbim",noticed wrong item expected adkbim
+1038,"Great experience with customer support, very satisfied. XxQjdjN",positive,web_form,2025-07-08,"great experience with customer support, very satisfied. xxqjdjn",great experience customer support satisfied xxqjdjn
+1039,"Regarding subscription cancel, looking for clarification. eegd EyI anX",neutral,facebook,2025-10-20,"regarding subscription cancel, looking for clarification. eegd eyi anx",regarding subscription cancel looking clarification eegd eyi anx
+1043,"Regarding wrong item, looking for clarification. PaTuR bgBX",neutral,facebook,2025-07-05,"regarding wrong item, looking for clarification. patur bgbx",regarding wrong item looking clarification patur bgbx
+1047,Feedback: missing items could be improved.,neutral,facebook,2025-10-29,feedback missing items could be improved.,feedback missing item could improved
+1048,"Regarding wrong item, looking for clarification. TOLbzeR",neutral,twitter,2025-09-20,"regarding wrong item, looking for clarification. tolbzer",regarding wrong item looking clarification tolbzer
+1050,"Terrible experience, pricing keeps happening. ewLiWUNl IXIIV LeJTWNFH",negative,chat,2025-08-07,"terrible experience, pricing keeps happening. ewliwunl ixiiv lejtwnfh",terrible experience pricing keep happening ewliwunl ixiiv lejtwnfh
+1057,"Support resolved my promo code not working quickly, thanks! zxFh SRbqAJoS",positive,facebook,2025-09-26,"support resolved my promo code not working quickly, thanks! zxfh srbqajos",support resolved promo code working quickly thanks zxfh srbqajos
+1062,The missing items problem is still not resolved. oVKCf NEPSK IEwzUk,negative,facebook,2025-06-22,the missing items problem is still not resolved. ovkcf nepsk iewzuk,missing item problem still resolved ovkcf nepsk iewzuk
+1063,I faced delivery delay again and I'm unhappy. XwRWeY,negative,twitter,2025-06-17,i faced delivery delay again and i'm unhappy. xwrwey,faced delivery delay unhappy xwrwey
+1065,"Very disappointed with wrong item, please fix immediately. pFiMOZ IOSHoHtg",negative,chat,2025-05-24,"very disappointed with wrong item, please fix immediately. pfimoz ioshohtg",disappointed wrong item please fix immediately pfimoz ioshohtg
+1066,"Loved the notification spam, everything worked perfectly!",positive,chat,2025-09-26,"loved the notification spam, everything worked perfectly!",loved notification spam everything worked perfectly
+1068,"Terrible experience, account blocked keeps happening. VPjQbCBQ",negative,instagram,2025-09-05,"terrible experience, account blocked keeps happening. vpjqbcbq",terrible experience account blocked keep happening vpjqbcbq
+1071,"Very disappointed with slow performance, please fix immediately. iDSbYAsC",negative,email,2025-08-19,"very disappointed with slow performance, please fix immediately. idsbyasc",disappointed slow performance please fix immediately idsbyasc
+1072,"Noticed delivery delay, is this expected? IxEKB FAJIc jpR",neutral,chat,2025-06-06,"noticed delivery delay, is this expected? ixekb fajic jpr",noticed delivery delay expected ixekb fajic jpr
+1078,Feedback: slow performance could be improved. egfC reV hPofY,neutral,facebook,2025-06-28,feedback slow performance could be improved. egfc rev hpofy,feedback slow performance could improved egfc rev hpofy
+1081,"Regarding promo code not working, looking for clarification. qNjP",neutral,twitter,2025-10-23,"regarding promo code not working, looking for clarification. qnjp",regarding promo code working looking clarification qnjp
+1089,I faced refund status again and I'm unhappy. CzTYw WhzJJBg GVM,negative,chat,2025-08-19,i faced refund status again and i'm unhappy. cztyw whzjjbg gvm,faced refund status unhappy cztyw whzjjbg gvm
+1103,Happy with the service and missing items handling. fogv UikyI gzzJg,positive,web_form,2025-08-13,happy with the service and missing items handling. fogv uikyi gzzjg,happy service missing item handling fogv uikyi gzzjg
+1109,Feedback: pricing could be improved. KAj Ghguojh Gec,neutral,web_form,2025-08-15,feedback pricing could be improved. kaj ghguojh gec,feedback pricing could improved kaj ghguojh gec
+1114,Happy with the service and warranty claim handling. rfIJO rMsO,positive,email,2025-09-15,happy with the service and warranty claim handling. rfijo rmso,happy service warranty claim handling rfijo rmso
+1116,"App feels smooth, product quality is much better now. QkxfWGpy Bhgv nTSVYUxL",positive,chat,2025-08-22,"app feels smooth, product quality is much better now. qkxfwgpy bhgv ntsvyuxl",app feel smooth product quality much better qkxfwgpy bhgv ntsvyuxl
+1126,Please provide an update on login issue.,neutral,email,2025-06-25,please provide an update on login issue.,please provide update login issue
+1133,Happy with the service and feature request handling. LtUejjSj,positive,instagram,2025-09-05,happy with the service and feature request handling. ltuejjsj,happy service feature request handling ltuejjsj
+1134,"Noticed customer support, is this expected? QJjh",neutral,web_form,2025-08-20,"noticed customer support, is this expected? qjjh",noticed customer support expected qjjh
+1135,"App feels smooth, wrong item is much better now. ftfaRWg",positive,email,2025-05-24,"app feels smooth, wrong item is much better now. ftfarwg",app feel smooth wrong item much better ftfarwg
+1145,"App feels smooth, refund status is much better now. rjwUJGo ozt",positive,email,2025-07-09,"app feels smooth, refund status is much better now. rjwujgo ozt",app feel smooth refund status much better rjwujgo ozt
+1150,"Unacceptable subscription cancel, I want a refund. tCCz QuEvEKM eskSsygf",negative,instagram,2025-07-31,"unacceptable subscription cancel, i want a refund. tccz quevekm eskssygf",unacceptable subscription cancel want refund tccz quevekm eskssygf
+1151,Happy with the service and app crash handling. mRchYK MKwcfE RTbsee,positive,twitter,2025-09-25,happy with the service and app crash handling. mrchyk mkwcfe rtbsee,happy service app crash handling mrchyk mkwcfe rtbsee
+1154,I have a question about delivery delay. Fji RJTCRV plWoetX,neutral,twitter,2025-06-26,i have a question about delivery delay. fji rjtcrv plwoetx,question delivery delay fji rjtcrv plwoetx
+1155,The payment failure problem is still not resolved. FeKyHvt PHk fsO,negative,chat,2025-07-27,the payment failure problem is still not resolved. fekyhvt phk fso,payment failure problem still resolved fekyhvt phk fso
+1156,"App feels smooth, account blocked is much better now. aVjkWme",positive,chat,2025-09-25,"app feels smooth, account blocked is much better now. avjkwme",app feel smooth account blocked much better avjkwme
+1157,"Very disappointed with duplicate charge, please fix immediately. asouk",negative,facebook,2025-08-11,"very disappointed with duplicate charge, please fix immediately. asouk",disappointed duplicate charge please fix immediately asouk
+1160,"Terrible experience, payment failure keeps happening. UeL PINi",negative,twitter,2025-09-08,"terrible experience, payment failure keeps happening. uel pini",terrible experience payment failure keep happening uel pini
+1164,Happy with the service and app crash handling. NqTP,positive,instagram,2025-05-25,happy with the service and app crash handling. nqtp,happy service app crash handling nqtp
+1166,"Support resolved my duplicate charge quickly, thanks! OnynTHhg",positive,twitter,2025-09-25,"support resolved my duplicate charge quickly, thanks! onynthhg",support resolved duplicate charge quickly thanks onynthhg
+1175,"Noticed feature request, is this expected? zKyobiy lDZOdQPY",neutral,facebook,2025-06-26,"noticed feature request, is this expected? zkyobiy ldzodqpy",noticed feature request expected zkyobiy ldzodqpy
+1183,"Unacceptable slow performance, I want a refund. zqPJ BaxRg",negative,web_form,2025-08-26,"unacceptable slow performance, i want a refund. zqpj baxrg",unacceptable slow performance want refund zqpj baxrg
+1187,"Noticed delivery delay, is this expected?",neutral,twitter,2025-06-03,"noticed delivery delay, is this expected?",noticed delivery delay expected
+1195,Happy with the service and order tracking handling. sPy KMatloTn,positive,instagram,2025-08-17,happy with the service and order tracking handling. spy kmatlotn,happy service order tracking handling spy kmatlotn
+1196,"Very disappointed with delivery delay, please fix immediately. RAMqi",negative,facebook,2025-09-26,"very disappointed with delivery delay, please fix immediately. ramqi",disappointed delivery delay please fix immediately ramqi
+1197,Feedback: pricing could be improved. RPEgHY uqim PAGORGnC,neutral,instagram,2025-07-24,feedback pricing could be improved. rpeghy uqim pagorgnc,feedback pricing could improved rpeghy uqim pagorgnc
+1198,Happy with the service and refund status handling. bKVe bMZGOj UpBmOOOI,positive,email,2025-07-12,happy with the service and refund status handling. bkve bmzgoj upbmoooi,happy service refund status handling bkve bmzgoj upbmoooi
+1200,"Regarding product quality, looking for clarification. njeRV",neutral,facebook,2025-06-25,"regarding product quality, looking for clarification. njerv",regarding product quality looking clarification njerv
+1201,Happy with the service and UI/UX issue handling. kvU VQjajDFb ZzFCi,positive,email,2025-07-07,happy with the service and ui ux issue handling. kvu vqjajdfb zzfci,happy service ui ux issue handling kvu vqjajdfb zzfci
+1202,I have a question about feature request.,neutral,instagram,2025-09-12,i have a question about feature request.,question feature request
+1203,"Unacceptable app crash, I want a refund. rlL",negative,chat,2025-06-04,"unacceptable app crash, i want a refund. rll",unacceptable app crash want refund rll
+1212,Feedback: notification spam could be improved. wjmlt,neutral,twitter,2025-06-09,feedback notification spam could be improved. wjmlt,feedback notification spam could improved wjmlt
+1215,"Great experience with feature request, very satisfied. FTSdUvNq kczco",positive,instagram,2025-06-02,"great experience with feature request, very satisfied. ftsduvnq kczco",great experience feature request satisfied ftsduvnq kczco
+1216,"Support resolved my customer support quickly, thanks!",positive,instagram,2025-07-02,"support resolved my customer support quickly, thanks!",support resolved customer support quickly thanks
+1219,Happy with the service and delivery delay handling. pqreOzcp zHVRWf,positive,email,2025-06-29,happy with the service and delivery delay handling. pqreozcp zhvrwf,happy service delivery delay handling pqreozcp zhvrwf
+1221,"Very disappointed with pricing, please fix immediately. ZWTnOfX nJP",negative,chat,2025-08-08,"very disappointed with pricing, please fix immediately. zwtnofx njp",disappointed pricing please fix immediately zwtnofx njp
+1227,"Very disappointed with feature request, please fix immediately. lIy jfkEBS",negative,web_form,2025-07-21,"very disappointed with feature request, please fix immediately. liy jfkebs",disappointed feature request please fix immediately liy jfkebs
+1232,"Support resolved my order tracking quickly, thanks! xnWewhA rwtctWk uEBz",positive,chat,2025-08-21,"support resolved my order tracking quickly, thanks! xnwewha rwtctwk uebz",support resolved order tracking quickly thanks xnwewha rwtctwk uebz
+1236,"Great experience with login issue, very satisfied. HKoaj",positive,facebook,2025-10-29,"great experience with login issue, very satisfied. hkoaj",great experience login issue satisfied hkoaj
+1237,"Terrible experience, account blocked keeps happening. irx Iwb TiNas",negative,web_form,2025-09-01,"terrible experience, account blocked keeps happening. irx iwb tinas",terrible experience account blocked keep happening irx iwb tinas
+1238,The UI/UX issue problem is still not resolved. JplANOf,negative,chat,2025-07-27,the ui ux issue problem is still not resolved. jplanof,ui ux issue problem still resolved jplanof
+1244,I have a question about missing items. foGCVZTj srEXojEK,neutral,chat,2025-10-06,i have a question about missing items. fogcvztj srexojek,question missing item fogcvztj srexojek
+1258,"Very disappointed with wrong item, please fix immediately. qWLywvvb bNehVOE",negative,facebook,2025-08-06,"very disappointed with wrong item, please fix immediately. qwlywvvb bnehvoe",disappointed wrong item please fix immediately qwlywvvb bnehvoe
+1259,"Support resolved my promo code not working quickly, thanks! uaPT ReoZfE",positive,instagram,2025-07-16,"support resolved my promo code not working quickly, thanks! uapt reozfe",support resolved promo code working quickly thanks uapt reozfe
+1264,Please provide an update on warranty claim. Fgfk,neutral,web_form,2025-09-01,please provide an update on warranty claim. fgfk,please provide update warranty claim fgfk
+1265,Happy with the service and notification spam handling. vZQRC,positive,facebook,2025-10-06,happy with the service and notification spam handling. vzqrc,happy service notification spam handling vzqrc
+1266,The warranty claim problem is still not resolved. hMmA,negative,email,2025-10-29,the warranty claim problem is still not resolved. hmma,warranty claim problem still resolved hmma
+1269,Feedback: order tracking could be improved. guEbHI cVYyLo,neutral,facebook,2025-06-12,feedback order tracking could be improved. guebhi cvyylo,feedback order tracking could improved guebhi cvyylo
+1270,"Support resolved my notification spam quickly, thanks!",positive,chat,2025-09-14,"support resolved my notification spam quickly, thanks!",support resolved notification spam quickly thanks
+1279,"Noticed payment failure, is this expected? wtG WqK gHCkzJ",neutral,instagram,2025-06-29,"noticed payment failure, is this expected? wtg wqk ghckzj",noticed payment failure expected wtg wqk ghckzj
+1282,"Regarding missing items, looking for clarification.",neutral,facebook,2025-05-21,"regarding missing items, looking for clarification.",regarding missing item looking clarification
+1286,"Unacceptable app crash, I want a refund. cCbQ VnKdT",negative,instagram,2025-07-15,"unacceptable app crash, i want a refund. ccbq vnkdt",unacceptable app crash want refund ccbq vnkdt
+1289,"Very disappointed with login issue, please fix immediately. kUdkQ WITmd",negative,web_form,2025-09-24,"very disappointed with login issue, please fix immediately. kudkq witmd",disappointed login issue please fix immediately kudkq witmd
+1293,"Great experience with UI/UX issue, very satisfied. OQB",positive,twitter,2025-08-08,"great experience with ui ux issue, very satisfied. oqb",great experience ui ux issue satisfied oqb
+1294,The delivery delay problem is still not resolved. gKCggGUs wdmEl,negative,instagram,2025-09-17,the delivery delay problem is still not resolved. gkcgggus wdmel,delivery delay problem still resolved gkcgggus wdmel
+1296,"Support resolved my order tracking quickly, thanks! ImpFygd WkKQU",positive,chat,2025-06-28,"support resolved my order tracking quickly, thanks! impfygd wkkqu",support resolved order tracking quickly thanks impfygd wkkqu
+1301,"Great experience with missing items, very satisfied. wNXbRoEp",positive,web_form,2025-05-24,"great experience with missing items, very satisfied. wnxbroep",great experience missing item satisfied wnxbroep
+1302,Happy with the service and warranty claim handling. xltIBI Csb,positive,facebook,2025-10-05,happy with the service and warranty claim handling. xltibi csb,happy service warranty claim handling xltibi csb
+1307,"Great experience with wrong item, very satisfied. PXemC",positive,facebook,2025-07-28,"great experience with wrong item, very satisfied. pxemc",great experience wrong item satisfied pxemc
+1316,"Unacceptable order tracking, I want a refund. dLnn RSCcmfAf mqt",negative,instagram,2025-10-24,"unacceptable order tracking, i want a refund. dlnn rsccmfaf mqt",unacceptable order tracking want refund dlnn rsccmfaf mqt
+1317,"Terrible experience, subscription cancel keeps happening. rvHyY btphEfk AOAEr",negative,twitter,2025-06-27,"terrible experience, subscription cancel keeps happening. rvhyy btphefk aoaer",terrible experience subscription cancel keep happening rvhyy btphefk aoaer
+1328,"Support resolved my account blocked quickly, thanks! AhzTkj agnCWM",positive,twitter,2025-06-04,"support resolved my account blocked quickly, thanks! ahztkj agncwm",support resolved account blocked quickly thanks ahztkj agncwm
+1331,"Unacceptable pricing, I want a refund. FfLdVXV xRpygjNV",negative,web_form,2025-09-10,"unacceptable pricing, i want a refund. ffldvxv xrpygjnv",unacceptable pricing want refund ffldvxv xrpygjnv
+1338,"Great experience with missing items, very satisfied. wUpVZN IhkR",positive,twitter,2025-06-15,"great experience with missing items, very satisfied. wupvzn ihkr",great experience missing item satisfied wupvzn ihkr
+1346,The slow performance problem is still not resolved. qRITbGa ETlk hQMokT,negative,email,2025-09-12,the slow performance problem is still not resolved. qritbga etlk hqmokt,slow performance problem still resolved qritbga etlk hqmokt
+1347,Feedback: feature request could be improved. kjvntEH BXTRTI Puszff,neutral,email,2025-07-15,feedback feature request could be improved. kjvnteh bxtrti puszff,feedback feature request could improved kjvnteh bxtrti puszff
+1356,I faced app crash again and I'm unhappy. PeK NCIAs ZRuL,negative,instagram,2025-07-16,i faced app crash again and i'm unhappy. pek ncias zrul,faced app crash unhappy pek ncias zrul
+1358,"Regarding payment failure, looking for clarification. cobGJb gOIgMoed",neutral,email,2025-10-30,"regarding payment failure, looking for clarification. cobgjb goigmoed",regarding payment failure looking clarification cobgjb goigmoed
+1361,Feedback: account blocked could be improved.,neutral,twitter,2025-05-08,feedback account blocked could be improved.,feedback account blocked could improved
+1363,The wrong item problem is still not resolved. ooKAtZL NLxEb,negative,twitter,2025-07-01,the wrong item problem is still not resolved. ookatzl nlxeb,wrong item problem still resolved ookatzl nlxeb
+1365,"App feels smooth, refund status is much better now. mhGyLDm nqrhqD",positive,email,2025-08-15,"app feels smooth, refund status is much better now. mhgyldm nqrhqd",app feel smooth refund status much better mhgyldm nqrhqd
+1373,Please provide an update on duplicate charge. kFLBnyWW ZWiLyqjy qjK,neutral,web_form,2025-09-17,please provide an update on duplicate charge. kflbnyww zwilyqjy qjk,please provide update duplicate charge kflbnyww zwilyqjy qjk
+1377,Please provide an update on promo code not working. Lon,neutral,instagram,2025-05-29,please provide an update on promo code not working. lon,please provide update promo code working lon
+1380,"Regarding feature request, looking for clarification. TqUcAw",neutral,email,2025-10-20,"regarding feature request, looking for clarification. tqucaw",regarding feature request looking clarification tqucaw
+1387,"Unacceptable feature request, I want a refund. ksk qetnVFb HuZKo",negative,facebook,2025-05-17,"unacceptable feature request, i want a refund. ksk qetnvfb huzko",unacceptable feature request want refund ksk qetnvfb huzko
+1400,Feedback: refund status could be improved. LjEY,neutral,instagram,2025-06-15,feedback refund status could be improved. ljey,feedback refund status could improved ljey
+1401,"Noticed feature request, is this expected?",neutral,web_form,2025-07-05,"noticed feature request, is this expected?",noticed feature request expected
+1404,"Great experience with feature request, very satisfied. KnzEs BRJiXEiD",positive,twitter,2025-10-29,"great experience with feature request, very satisfied. knzes brjixeid",great experience feature request satisfied knzes brjixeid
+1416,I have a question about wrong item. UYXkY,neutral,instagram,2025-06-07,i have a question about wrong item. uyxky,question wrong item uyxky
+1419,"Support resolved my customer support quickly, thanks! wLiC",positive,twitter,2025-08-06,"support resolved my customer support quickly, thanks! wlic",support resolved customer support quickly thanks wlic
+1424,"App feels smooth, UI/UX issue is much better now. NtrQ Fuelzcp rIw",positive,web_form,2025-07-14,"app feels smooth, ui ux issue is much better now. ntrq fuelzcp riw",app feel smooth ui ux issue much better ntrq fuelzcp riw
+1428,"Noticed delivery delay, is this expected? JaHIvc nGFPxt LRYfjw",neutral,chat,2025-08-09,"noticed delivery delay, is this expected? jahivc ngfpxt lryfjw",noticed delivery delay expected jahivc ngfpxt lryfjw
+1435,"Terrible experience, wrong item keeps happening. LGwo",negative,chat,2025-08-28,"terrible experience, wrong item keeps happening. lgwo",terrible experience wrong item keep happening lgwo
+1439,Happy with the service and account blocked handling. LMeVY DZGC KcDl,positive,facebook,2025-08-22,happy with the service and account blocked handling. lmevy dzgc kcdl,happy service account blocked handling lmevy dzgc kcdl
+1459,"Support resolved my customer support quickly, thanks! IJfEvv HGhG",positive,facebook,2025-05-23,"support resolved my customer support quickly, thanks! ijfevv hghg",support resolved customer support quickly thanks ijfevv hghg
+1470,"Very disappointed with order tracking, please fix immediately.",negative,facebook,2025-08-12,"very disappointed with order tracking, please fix immediately.",disappointed order tracking please fix immediately
+1472,"Very disappointed with order tracking, please fix immediately. NfivrVP nrKx",negative,facebook,2025-09-05,"very disappointed with order tracking, please fix immediately. nfivrvp nrkx",disappointed order tracking please fix immediately nfivrvp nrkx
+1477,"Unacceptable order tracking, I want a refund. hptH SEh nLM",negative,web_form,2025-09-12,"unacceptable order tracking, i want a refund. hpth seh nlm",unacceptable order tracking want refund hpth seh nlm
+1488,Feedback: pricing could be improved. CejRd BdlE yfTcPdy,neutral,web_form,2025-08-24,feedback pricing could be improved. cejrd bdle yftcpdy,feedback pricing could improved cejrd bdle yftcpdy
+1495,The notification spam problem is still not resolved. aUAzjN,negative,twitter,2025-10-22,the notification spam problem is still not resolved. auazjn,notification spam problem still resolved auazjn
+1499,"Terrible experience, app crash keeps happening. SFiX HPOoWy",negative,twitter,2025-07-19,"terrible experience, app crash keeps happening. sfix hpoowy",terrible experience app crash keep happening sfix hpoowy
